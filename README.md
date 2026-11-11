@@ -16,8 +16,6 @@
 
 		- 调用模型：Gemini 3.8 Flash (High) + Gemini 4 Argon
 
-- AI对话记录：见仓库文件夹（chat-session）
-
 
 ---
 
