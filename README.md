@@ -1,5 +1,26 @@
 # PAPERFORGE · 纸模智能生产系统 (Dark Command Center)
 
+---
+
+- 使用的AI工具
+
+	- vscode + claude code插件 （主要做复杂算法层）
+
+		- claude code调用模型：GPT-6.1-sol (High)
+
+	- chatgpt桌面版中codex （主要做复杂算法层）
+
+		- 调用模型：GPT-6.1-sol (High)
+
+	- Antigravity CLI （主要配合skill做前端UI层）
+
+		- 调用模型：Gemini 3.8 Flash (High) + Gemini 4 Argon
+
+- AI对话记录：见仓库文件夹（chat-session）
+
+
+---
+
 基于 Figma 原型设计（[MuEDpT3CiYXiGc9AKLBPgJ](https://www.figma.com/design/MuEDpT3CiYXiGc9AKLBPgJ)）1:1 还原构建的低多边形（Low-Poly）3D 纸模生产级工作台。
 
 > 📖 **核心技术演进规划**：深入剖析纸艺大师底层几何原理与系统五大工业级借鉴方案，详见 [纸艺大师面片与曲面展开借鉴方案.md](file:///D:/01/lastui/纸艺大师面片与曲面展开借鉴方案.md)。
