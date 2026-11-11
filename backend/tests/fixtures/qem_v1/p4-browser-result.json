@@ -1,0 +1,255 @@
+{
+  "page_errors": [],
+  "console_errors": [],
+  "checks": {
+    "runtime_cwd_and_storage_preflight_passed_before_workspace_requests": true,
+    "created_project_file_exists_in_verified_temp_storage": true,
+    "upload_preserves_working_geometry_and_experimental_candidates": true,
+    "frontend_unfold_preserves_candidate_identity_and_sources": true,
+    "reunfold_records_history_without_losing_manifest": true,
+    "size_change_invalidates_old_diagnostics": true,
+    "undo_restores_size_and_diagnostics": true,
+    "history_restore_recovers_corresponding_size_and_seams": true,
+    "texture_and_project_disk_save_reload_preserve_all_candidate_data": true,
+    "native_quad_pentagon_all_uv_corners_materials_and_source_rings_survive_ui_unfold_texture_disk_reload": true,
+    "no_page_errors": true,
+    "no_console_errors": true
+  },
+  "stages": {
+    "backend_first_unfold": {
+      "working_faces": 1998,
+      "candidate_count": 364,
+      "island_count": 33,
+      "max_curved_edge_error_mm": 0.007890919067379265,
+      "cut_reason_counts": {
+        "manual_seam": 0,
+        "cycle_opening": 748,
+        "overlap": 1316,
+        "bottleneck_split": 0
+      }
+    },
+    "frontend_unfold": {
+      "working_faces": 1998,
+      "candidate_count": 364,
+      "island_count": 181,
+      "max_curved_edge_error_mm": 0.008264594230673161,
+      "cut_reason_counts": {
+        "manual_seam": 0,
+        "cycle_opening": 810,
+        "overlap": 1250,
+        "bottleneck_split": 300
+      }
+    },
+    "frontend_reunfold": {
+      "working_faces": 1998,
+      "candidate_count": 364,
+      "island_count": 145,
+      "max_curved_edge_error_mm": 0.007971058645709572,
+      "cut_reason_counts": {
+        "manual_seam": 0,
+        "cycle_opening": 704,
+        "overlap": 1368,
+        "bottleneck_split": 216
+      }
+    },
+    "native_quad_pentagon_unfold": {
+      "working_faces": 2,
+      "candidate_count": 2,
+      "island_count": 2,
+      "max_curved_edge_error_mm": 0,
+      "cut_reason_counts": {
+        "manual_seam": 0,
+        "cycle_opening": 0,
+        "overlap": 0,
+        "bottleneck_split": 0
+      }
+    },
+    "native_texture_render": {
+      "visible_uv_triangle_patterns": 5,
+      "original_model_mode": true,
+      "material_mode": true,
+      "all_parts_selected": true
+    }
+  },
+  "workspace_responses": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17?_t=1794114493503",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17?_t=1794114625484",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3104/api/workspace/4927c201f9595b76?_t=1794114639925",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/4927c201f9595b76",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:3104/api/workspace/4927c201f9595b76?_t=1794114642536",
+      "status": 200
+    }
+  ],
+  "previous_run_isolation_incident": {
+    "project_ids": [
+      "e9ab011f6d704bfa",
+      "cd707c026ecae41a"
+    ],
+    "cause": "TEMP Next launcher omitted subprocess cwd; workspace storage depended on inherited cwd.",
+    "temporary_project_storage_existed": false,
+    "real_project_content_read_for_verification": false,
+    "rollback_or_cleanup_performed": false,
+    "previous_isolation_claim_retracted": true,
+    "coordinator_confirmed_both_known_test_files_exist_in_repo_storage": true,
+    "last_active_risk": "createDiskProject and saveDiskProject write last_active.txt; original value was not snapshotted and was not rolled back."
+  },
+  "isolation_preflight": {
+    "cwd": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app",
+    "storage": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app\\storage\\projects",
+    "backend": "http://127.0.0.1:8004"
+  },
+  "isolated_project_id": "ce7cb8c088e6ab17",
+  "response_body_cancellation_note": "The 10 PUT net::ERR_ABORTED notifications below follow HTTP 200 responses and the intentional response.body.cancel() fix; final project bytes and reload were separately verified. Page and console error arrays are empty.",
+  "failed_requests": [
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/ce7cb8c088e6ab17",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:3104/api/workspace/4927c201f9595b76",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "not_tested": [
+    "Manual seam UI: Step02Seams is not mounted in the actual Step 2 workspace; no reachable edge drawing or belly-seam button."
+  ],
+  "backend_patch_diagnostics_count": 364,
+  "native_uv_isolated_project_id": "4927c201f9595b76",
+  "native_visual_confirmation": {
+    "project_id": "b42186ded2500a53",
+    "result_file": "p4-native-browser-result.json",
+    "screenshot": "p4-native-uv.png",
+    "completed": true,
+    "runtime_original_model_material_all_parts_and_5_uv_patterns_asserted_while_mouse_held": true
+  },
+  "source_copy_verification": {
+    "all_10_key_production_files_match_temp": true,
+    "store_sha256": "9ae0f3218a32598cc85c437222d5dedf0e1bc167f084e1932bed3d661230edfc"
+  },
+  "isolation": {
+    "project_storage": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app\\storage\\projects",
+    "project_storage_exists": true,
+    "real_user_directories_read_for_hash": false,
+    "real_directory_before_after_hash_verified": false
+  },
+  "expected_checks": [
+    "runtime_cwd_and_storage_preflight_passed_before_workspace_requests",
+    "created_project_file_exists_in_verified_temp_storage",
+    "upload_preserves_working_geometry_and_experimental_candidates",
+    "frontend_unfold_preserves_candidate_identity_and_sources",
+    "reunfold_records_history_without_losing_manifest",
+    "size_change_invalidates_old_diagnostics",
+    "undo_restores_size_and_diagnostics",
+    "history_restore_recovers_corresponding_size_and_seams",
+    "texture_and_project_disk_save_reload_preserve_all_candidate_data",
+    "native_quad_pentagon_all_uv_corners_materials_and_source_rings_survive_ui_unfold_texture_disk_reload",
+    "no_page_errors",
+    "no_console_errors"
+  ],
+  "completed": true
+}

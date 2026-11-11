@@ -1,0 +1,42 @@
+{
+  "name": "paperforge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "backend": "python backend/run_server.py",
+    "test:backend": "python -m pytest backend/tests -q -c backend/pyproject.toml -o pythonpath=.",
+    "test:obj": "node --test src/utils/objPatches.test.cjs src/utils/objManufacturing.test.cjs src/utils/objInspection.test.cjs src/utils/manualSegmentation.test.cjs src/utils/partPatchRecognition.test.cjs src/utils/meshPreprocessing.test.cjs",
+    "test:topology": "node --test src/utils/meshPreprocessing.test.cjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.3",
+    "@react-three/fiber": "^8.17.10",
+    "better-sqlite3": "^13.0.3",
+    "clsx": "^2.1.1",
+    "konva": "^9.3.16",
+    "lucide-react": "^0.453.0",
+    "meshoptimizer": "^0.18.1",
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-konva": "^18.2.10",
+    "tailwind-merge": "^2.5.4",
+    "three": "^0.169.0",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  }
+}

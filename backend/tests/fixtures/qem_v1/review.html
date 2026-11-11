@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>qem-v1 · 结构线与面片核对（P0–P3）</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 14px/1.6 system-ui, sans-serif; color: #e2e8f0; background: #0c1829; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: 100vh; }
+    #view { position: relative; min-width: 0; overflow: hidden; }
+    #view canvas { position: absolute; inset: 0; }
+    #labels { pointer-events: none; }
+    aside { padding: 20px; background: #142238; overflow: auto; }
+    h1 { font-size: 18px; margin: 0 0 12px; }
+    button, input, select { font: inherit; color: inherit; background: #223650; border: 1px solid #49607d; border-radius: 4px; padding: 7px; }
+    button { cursor: pointer; }
+    button:hover { background: #345071; }
+    button:disabled { opacity: .5; cursor: default; }
+    input[type=text], select { width: 100%; }
+    input[type=number] { width: 78px; }
+    label { display: block; margin: 12px 0 4px; }
+    .row { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+    .note { color: #b5c7dd; font-size: 12px; }
+    #status { white-space: pre-wrap; overflow-wrap: anywhere; color: #f7cc72; }
+    :root { --trace-selected: #d95926; --trace-context: #a8b3c2; }
+    details { margin: 12px 0; border-block: 1px solid #49607d; padding: 8px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    #traceInfo, #chainInfo, #comparisonInfo, #partitionInfo, #patchInfo { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+    .legend-patch-surface { height: 10px; background: #3987e5; }
+    .legend-patch-boundary { border-top: 3px dashed #d95926; }
+    .legend-patch-context { border-top: 2px solid #a8b3c2; }
+    .legend-patch-guide { border-top: 2px dashed #a8b3c2; }
+    #patchRows tr { cursor: pointer; }
+    #patchRows tr[aria-selected=true] { background: #223f63; }
+    #patchRows tr:focus { outline: 2px solid #3987e5; outline-offset: -2px; }
+    table { width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 8px; }
+    th, td { text-align: left; padding: 5px 2px; border-bottom: 1px solid #49607d; }
+    td button { padding: 2px; font-size: 11px; text-align: left; }
+    .legend-mark { display: inline-block; width: 18px; margin-right: 5px; vertical-align: middle; }
+    .legend-auto { border-top: 3px dashed var(--trace-selected); }
+    .legend-reference { border-top: 2px solid #66e2a7; }
+    .legend-context { border-top: 2px solid var(--trace-context); }
+    #hover { position: absolute; left: 14px; bottom: 12px; background: #142238; padding: 6px 10px; pointer-events: none; }
+    @media (max-width: 800px) { main { grid-template-columns: minmax(0, 1fr) 300px; } aside { padding: 12px; } }
+  </style>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<main>
+  <div id="view"><canvas id="labels"></canvas><div id="hover">模型载入中</div></div>
+  <aside>
+    <h1>qem-v1 · 结构线与面片核对（P0–P3）</h1>
+    <p class="note">仅检查固定夹具，不连接工程或上传接口。黄色是候选线，绿色是已标为人工确认的线。线条透视显示，背面的路径也可见，请切换视角核对。确认结果需导出，刷新不会自动写入。</p>
+    <div class="row"><button data-view="top">固定俯视</button><button data-view="side">固定侧视</button><button data-view="rear_oblique">固定后斜视</button></div>
+    <details id="structurePanel">
+      <summary>P1 / P2 · 自动结构线诊断（不影响展开）</summary>
+      <label for="traceStage">对比阶段</label><select id="traceStage"><option value="P1">P1 · 原网格边链</option><option value="P2">P2 · 方向场与结构线网</option></select>
+      <button id="loadTrace">载入 P1 追踪结果</button>
+      <p id="traceInfo" role="status">尚未载入；使用 obj_structure_trace.py 生成 structure.json。</p>
+      <label for="chainFilter">边链类别</label>
+      <select id="chainFilter"><option value="structure_candidate">结构候选</option><option value="uncertain">不确定</option><option value="diagonal_like">疑似剖分对角线</option><option value="short_fragment">短碎线</option><option value="all">全部边链</option></select>
+      <label for="familyFilter">P2 线族（局部坐标图 A / B，不代表解剖方向）</label><select id="familyFilter" disabled><option value="all">全部线族</option></select>
+      <label for="chainSelect">自动边链与置信度</label><select id="chainSelect" disabled></select>
+      <label><input type="checkbox" id="showField" disabled> P2 可信方向场（灰色短十字）</label>
+      <label><input type="checkbox" id="showJunctions" disabled> P2 交汇点（白色方点）</label>
+      <label><input type="checkbox" id="showSingularities" disabled> P2 奇点诊断（橙色圆环）</label>
+      <p id="networkInfo" class="note"></p>
+      <details id="networkDetails" hidden><summary>P2 交汇 / 奇点数据表</summary><table><thead><tr><th>类别</th><th>位置</th><th>证据</th></tr></thead><tbody id="networkRows"></tbody></table></details>
+      <label><input type="checkbox" id="showAllChains"> 同时显示当前类别的其他边链</label>
+      <label><input type="checkbox" id="showTrace" checked> 显示自动边链与遗漏标记</label>
+      <p class="note"><span class="legend-mark legend-reference"></span>实线：已确认参考线<br><span class="legend-mark legend-auto"></span>虚线：选中自动边链<br><span class="legend-mark legend-context"></span>灰线：其他自动边链<br>白色方点：当前参考线遗漏边的中点。路径均透视显示；悬停查看边链编号。</p>
+      <p id="chainInfo"></p><p id="comparisonInfo"></p>
+      <details id="comparisonDetails"><summary>参考线对比表</summary><table><thead><tr><th>参考线</th><th>命中/总边</th><th>连续</th><th>单链最多</th></tr></thead><tbody id="comparisonRows"></tbody></table></details>
+      <p class="note">置信度是启发式证据分数，不是概率。未标注边不能直接算误检；自动候选不是切缝、制造面片或岛面。修改参考线后，原对比失效。</p>
+    </details>
+    <details id="partitionPanel">
+      <summary>P3 · 实验性面片分区（独立诊断，不影响展开）</summary>
+      <div class="row"><button id="loadPartitions">载入 P3 partitions.json</button><button id="clearPartitions">清空 P3</button></div>
+      <label for="partitionVariant">分区方案（本地切换，不重新请求）</label>
+      <select id="partitionVariant" disabled><option value="structured">structured · 结构引导</option><option value="control">control · 对照</option></select>
+      <label for="patchSelect">候选 patch（编号从 0 开始）</label><select id="patchSelect" disabled></select>
+      <label><input type="checkbox" id="showPartitions" disabled> 显示 P3 分区与选中表面</label>
+      <label><input type="checkbox" id="showPatchGuides" disabled> 显示内部引导（灰色虚线）</label>
+      <p class="note"><span class="legend-mark legend-patch-surface"></span>蓝色表面：选中 patch（不使用随机彩虹色）<br><span class="legend-mark legend-patch-boundary"></span>橙色虚线：选中 patch 边界<br><span class="legend-mark legend-patch-context"></span>灰色实线：其他 patch 边界<br><span class="legend-mark legend-patch-guide"></span>灰色虚线：当前 patch 内部引导<br>planar = 平面候选；curved = 曲面候选。边界与引导透视显示。普通点击模型选择 patch，拖拽仍旋转；Shift 点击仍编辑 P0 参考线。P3 显示时暂隐人工参考线，关闭或清空后恢复。</p>
+      <p id="partitionInfo" role="status">尚未载入 partitions.json。P3 为实验分区，未进行展开验证，不能作为已确认制造面片。</p>
+      <p id="patchInfo"></p>
+      <details id="patchDetails"><summary>候选 patch 数据表（点击行选择）</summary><table><thead><tr><th>patch</th><th>类型</th><th>面数</th><th>置信度</th><th>边界数</th></tr></thead><tbody id="patchRows"></tbody></table></details>
+    </details>
+    <label><input type="checkbox" id="showIds"> 显示朝向视角的顶点编号</label>
+    <div class="row">编号 Z 范围（mm）<input id="zMin" type="number" value="-125"><input id="zMax" type="number" value="125"></div>
+    <label for="pathSelect">参考线</label><select id="pathSelect"></select>
+    <label for="pathName">名称</label><input id="pathName" type="text" maxlength="100">
+    <label for="indices">顶点序列（从 0 开始；闭环需重复起点）</label><input id="indices" type="text" placeholder="例如：12, 37, 81">
+    <div class="row"><button id="update">应用为候选线</button><button id="new">新建候选线</button></div>
+    <p class="note">按住 Shift 点击模型顶点可追加序列；每一步必须是原网格中的边。普通拖拽旋转，滚轮缩放。输入或修改序列会撤销该线原有确认。</p>
+    <div class="row"><button id="confirm">我已核对，确认当前线</button><button id="reject">标为不采用</button></div>
+    <label><input type="checkbox" id="wire" checked> 显示原始三角边</label>
+    <div class="row"><button id="export">导出核对 JSON</button></div>
+    <input id="import" type="file" accept="application/json,.json" aria-label="导入已导出的核对 JSON">
+    <p id="status">正在验证夹具 SHA-256…</p>
+  </aside>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from '/node_modules/three/examples/jsm/controls/OrbitControls.js';
+
+const $ = (id) => document.getElementById(id);
+const state = await fetch('./references.json').then((response) => response.json());
+const bytes = await fetch('./original.obj').then((response) => response.arrayBuffer());
+const digest = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map((x) => x.toString(16).padStart(2, '0')).join('');
+if (digest !== state.model_sha256) throw new Error('夹具哈希不匹配，禁止使用旧参考线。');
+const vertices = [], faces = [];
+for (const raw of new TextDecoder().decode(bytes).split(/\r?\n/)) {
+  const tokens = raw.split('#')[0].trim().split(/\s+/);
+  if (tokens[0] === 'v') vertices.push(tokens.slice(1, 4).map(Number));
+  if (tokens[0] === 'f') faces.push(tokens.slice(1).map((token) => { const i = Number(token.split('/')[0]); return i > 0 ? i - 1 : vertices.length + i; }));
+}
+if (vertices.length !== 1001 || faces.length !== 1998 || faces.some((face) => face.length !== 3)) throw new Error('该核对页仅适用于固定的 qem-v1 三角网格。');
+const edgeKey = (a, b) => a < b ? `${a}:${b}` : `${b}:${a}`;
+const edgeSet = new Set(faces.flatMap((face) => face.map((a, i) => edgeKey(a, face[(i + 1) % face.length]))));
+const sourceBounds = new THREE.Box3().setFromPoints(vertices.map((v) => new THREE.Vector3(...v)));
+const center = sourceBounds.getCenter(new THREE.Vector3());
+const sourceSize = sourceBounds.getSize(new THREE.Vector3());
+const scale = 250 / Math.max(sourceSize.x, sourceSize.y, sourceSize.z);
+const points = vertices.map((v) => new THREE.Vector3(...v).sub(center).multiplyScalar(scale));
+const geometry = new THREE.BufferGeometry();
+geometry.setAttribute('position', new THREE.Float32BufferAttribute(points.flatMap((p) => p.toArray()), 3));
+geometry.setIndex(faces.flat());
+geometry.computeVertexNormals();
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#0c1829');
+scene.add(new THREE.HemisphereLight(0xffffff, 0x41557a, 2.4));
+const light = new THREE.DirectionalLight(0xffffff, 2);
+light.position.set(200, 300, 150);
+scene.add(light);
+const surface = new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({ color: '#77aee8', roughness: 1, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
+scene.add(surface);
+const wire = new THREE.LineSegments(new THREE.WireframeGeometry(geometry), new THREE.LineBasicMaterial({ color: '#294d76', transparent: true, opacity: .8 }));
+scene.add(wire);
+const lines = new THREE.Group();
+scene.add(lines);
+const traceLayer = new THREE.Group();
+scene.add(traceLayer);
+let traceReport = null;
+let traceGeneration = 0;
+// P3 owns its report, request generation and layers; it never changes trace state.
+const partitionLayer = new THREE.Group(), patchGuideLayer = new THREE.Group();
+partitionLayer.name = 'partitionLayer'; patchGuideLayer.name = 'patchGuideLayer';
+partitionLayer.visible = patchGuideLayer.visible = false;
+scene.add(partitionLayer, patchGuideLayer);
+let partitionReport = null, partitionIndexes = null;
+let partitionGeneration = 0;
+let partitionReferenceVisibility = null;
+const fieldLayer = new THREE.Group(), graphLayer = new THREE.Group();
+scene.add(fieldLayer, graphLayer);
+const ringCanvas = document.createElement('canvas');
+ringCanvas.width = ringCanvas.height = 32;
+const ringContext = ringCanvas.getContext('2d');
+ringContext.strokeStyle = '#ffffff'; ringContext.lineWidth = 6;
+ringContext.beginPath(); ringContext.arc(16, 16, 11, 0, 2 * Math.PI); ringContext.stroke();
+const ringTexture = new THREE.CanvasTexture(ringCanvas);
+const chainClasses = { structure_candidate: '结构候选', uncertain: '不确定', diagonal_like: '疑似对角线', short_fragment: '短碎线' };
+const view = $('view');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+view.prepend(renderer.domElement);
+const camera = new THREE.OrthographicCamera(-150, 150, 150, -150, 1, 2000);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 0, 0);
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+const labels = $('labels');
+let active = 0;
+let viewName = 'top';
+let hoverId = null;
+let hoverFaceId = null;
+let partitionGesture = null;
+let dirty = true;
+
+function pathError(path) {
+  if (!Array.isArray(path.vertex_ids) || path.vertex_ids.length < 2) return '至少需要两个顶点';
+  for (const id of path.vertex_ids) if (!Number.isInteger(id) || id < 0 || id >= points.length) return `非法顶点 ${id}`;
+  for (let i = 1; i < path.vertex_ids.length; i++) if (!edgeSet.has(edgeKey(path.vertex_ids[i - 1], path.vertex_ids[i]))) return `${path.vertex_ids[i - 1]} → ${path.vertex_ids[i]} 不是原网格边`;
+  return null;
+}
+function current() { return state.paths[active]; }
+function resize() {
+  const width = view.clientWidth, height = view.clientHeight;
+  renderer.setSize(width, height);
+  labels.width = width; labels.height = height;
+  const span = state.views[viewName].span_mm;
+  camera.left = -span * width / height / 2; camera.right = -camera.left;
+  camera.top = span / 2; camera.bottom = -span / 2;
+  camera.updateProjectionMatrix(); dirty = true;
+}
+function preset(name) {
+  viewName = name;
+  const setting = state.views[name];
+  camera.up.fromArray(setting.up);
+  camera.position.fromArray(setting.direction).normalize().multiplyScalar(500);
+  controls.target.set(0, 0, 0); camera.zoom = 1; camera.lookAt(controls.target);
+  controls.update(); resize();
+}
+function renderPaths() {
+  for (const line of [...lines.children]) { lines.remove(line); line.geometry.dispose(); line.material.dispose(); }
+  state.paths.forEach((path, index) => {
+    if (pathError(path) || path.review_status === 'rejected') return;
+    const color = path.review_status === 'confirmed' ? '#66e2a7' : index === active ? '#ffe16a' : '#f9a958';
+    const pathPoints = path.vertex_ids.map((id) => points[id].clone());
+    const material = new THREE.LineBasicMaterial({ color, depthTest: false, transparent: true, opacity: index === active ? 1 : .7 });
+    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pathPoints), material);
+    line.renderOrder = 10;
+    lines.add(line);
+  });
+  dirty = true;
+}
+function selectedChain() { return $('chainSelect').value === '' ? null : traceReport?.chains.find((chain) => chain.id === Number($('chainSelect').value)); }
+function matchesFilters(chain) {
+  const family = $('familyFilter').value;
+  return ($('chainFilter').value === 'all' || chain.classification === $('chainFilter').value) && (family === 'all' || (family === 'uncertain' ? chain.family_status !== 'consistent' : chain.family === family && chain.family_status === 'consistent'));
+}
+function clearLayer(layer) {
+  for (const object of [...layer.children]) { layer.remove(object); object.geometry.dispose(); object.material.dispose(); }
+}
+function renderNetwork() {
+  clearLayer(fieldLayer); clearLayer(graphLayer);
+  if (traceReport?.stage !== 'P2') { dirty = true; return; }
+  if ($('showField').checked) {
+    const positions = [];
+    for (const sample of traceReport.field) {
+      if (sample.status !== 'supported') continue;
+      for (const direction of sample.directions) {
+        const delta = new THREE.Vector3(...direction).multiplyScalar(1.4);
+        positions.push(points[sample.vertex_id].clone().sub(delta), points[sample.vertex_id].clone().add(delta));
+      }
+    }
+    const lines = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(positions), new THREE.LineBasicMaterial({ color: '#a8b3c2', transparent: true, opacity: .55, depthTest: false }));
+    lines.renderOrder = 8; fieldLayer.add(lines);
+  }
+  if ($('showJunctions').checked) {
+    const data = traceReport.graph.junctions;
+    const markers = new THREE.Points(new THREE.BufferGeometry().setFromPoints(data.map((entry) => points[entry.vertex_id])), new THREE.PointsMaterial({ color: '#ffffff', size: 8, sizeAttenuation: false, depthTest: false }));
+    markers.userData.diagnostics = data; markers.userData.kind = 'junction'; markers.renderOrder = 15; graphLayer.add(markers);
+  }
+  if ($('showSingularities').checked) {
+    const data = traceReport.singularities;
+    const positions = data.map((entry) => entry.vertex_ids.reduce((center, id) => center.add(points[id]), new THREE.Vector3()).divideScalar(entry.vertex_ids.length));
+    const markers = new THREE.Points(new THREE.BufferGeometry().setFromPoints(positions), new THREE.PointsMaterial({ color: '#d95926', map: ringTexture, transparent: true, alphaTest: .2, size: 12, sizeAttenuation: false, depthTest: false }));
+    markers.userData.diagnostics = data; markers.userData.kind = 'singularity'; markers.renderOrder = 16; graphLayer.add(markers);
+  }
+  dirty = true;
+}
+function updateNetworkControls() {
+  const enabled = traceReport?.stage === 'P2';
+  for (const id of ['showField', 'showJunctions', 'showSingularities', 'familyFilter']) $(id).disabled = !enabled;
+  $('networkDetails').hidden = !enabled;
+  $('familyFilter').replaceChildren(new Option('全部线族', 'all'));
+  if (enabled) {
+    for (const family of traceReport.graph.families) $('familyFilter').add(new Option(family.id, family.id));
+    $('familyFilter').add(new Option('线族不确定 / 跨缝', 'uncertain'));
+  }
+  const summary = traceReport?.summary;
+  $('networkInfo').textContent = enabled ? `${summary.candidate_edge_count} 条候选原边，其中 ${summary.completion_candidate_edge_count} 条由方向场新增；${summary.loop_count} 条闭环（不代表参考横环已闭合）。\n${summary.graph_segment_count} 条图段；${summary.junction_count} 个交汇；${summary.singularity_count} 个离散奇点诊断；${summary.family_seam_count} 条线族接缝；${summary.uncertain_field_count} 处场不确定。\n直接沿原边追踪，没有拟合 / 贴边连续曲线；不报告虚假的 0 mm 贴边误差。线族跨缝不强行统一，奇点不是已人工确认的形体特征。` : '';
+  $('networkRows').replaceChildren(...(enabled ? [...traceReport.graph.junctions, ...traceReport.singularities] : []).map((entry) => {
+    const row = document.createElement('tr');
+    for (const value of [entry.kind, entry.vertex_id === undefined ? `面 ${entry.face_id} · 指数 ${entry.cross_index}` : `顶点 ${entry.vertex_id} · ${entry.edge_ids.length} 边`, entry.confidence.toFixed(3)]) { const cell = document.createElement('td'); cell.textContent = value; row.append(cell); }
+    return row;
+  }));
+  renderNetwork();
+}
+function currentComparison() {
+  const comparison = traceReport?.evaluation?.references.find((entry) => entry.reference_id === current()?.id);
+  return comparison && current().review_status === 'confirmed' && JSON.stringify(current().vertex_ids) === JSON.stringify(comparison.reference_vertex_ids) ? comparison : null;
+}
+function renderTrace() {
+  for (const line of [...traceLayer.children]) { traceLayer.remove(line); line.geometry.dispose(); line.material.dispose(); }
+  const selected = selectedChain();
+  traceLayer.visible = $('showTrace').checked;
+  const css = getComputedStyle(document.documentElement);
+  for (const chain of traceReport?.chains || []) {
+    const isSelected = chain.id === selected?.id;
+    if (!isSelected && (!$('showAllChains').checked || !matchesFilters(chain))) continue;
+    const geometry = new THREE.BufferGeometry().setFromPoints(chain.vertex_ids.map((id) => points[id]));
+    const material = isSelected
+      ? new THREE.LineDashedMaterial({ color: css.getPropertyValue('--trace-selected').trim(), dashSize: 2.5, gapSize: 1.8, depthTest: false })
+      : new THREE.LineBasicMaterial({ color: css.getPropertyValue('--trace-context').trim(), depthTest: false, transparent: true, opacity: .4 });
+    const line = new THREE.Line(geometry, material);
+    if (isSelected) line.computeLineDistances();
+    line.userData.chainId = chain.id; line.renderOrder = isSelected ? 13 : 9;
+    traceLayer.add(line);
+  }
+  const comparison = currentComparison();
+  if (comparison?.missed_edges.length) {
+    const positions = comparison.missed_edges.map(([u, v]) => points[u].clone().add(points[v]).multiplyScalar(.5));
+    const markers = new THREE.Points(new THREE.BufferGeometry().setFromPoints(positions), new THREE.PointsMaterial({ color: '#ffffff', size: 6, sizeAttenuation: false, depthTest: false }));
+    markers.renderOrder = 14; traceLayer.add(markers);
+  }
+  const features = selected?.features;
+  const detail = selected && traceReport.stage === 'P2' ? `线族 ${selected.family || '不确定'}（${selected.family_status}）\n场偏差均值 ${features.mean_field_alignment_deg.toFixed(1)}° / 最大 ${features.max_field_alignment_deg.toFixed(1)}°；最大逐边转角 ${features.max_turn_deg.toFixed(1)}°\n新增原边 ${features.completion_edge_count} 条；未拟合连续曲线，贴边偏差未测` : selected ? `局部延续 ${features.continuity.toFixed(3)}；长程 ${features.long_range_consistency.toFixed(3)}\n邻向支持 ${features.parallel_support.toFixed(3)}；对角线证据 ${features.diagonal_support.toFixed(3)}` : '';
+  $('chainInfo').textContent = selected ? `边链 #${selected.id} · ${chainClasses[selected.classification]} · 置信度 ${selected.confidence.toFixed(3)}\n${selected.edge_ids.length} 条边 · ${selected.closed ? '闭环' : '开放链'}\n终止：${selected.termination_reasons.join(' / ')}\n${detail}\n顶点：${selected.vertex_ids.join(', ')}` : '当前类别无边链。';
+  $('comparisonInfo').textContent = !traceReport ? '' : comparison ? `当前参考线：命中 ${comparison.matched_edge_count}/${comparison.reference_edge_count} 条边\n沿参考序列连续命中 ${comparison.longest_contiguous_match_edges} 条；单条自动链最多覆盖 ${comparison.best_chain_overlap_edges} 条\n遗漏：${comparison.missed_edge_diagnostics.map((edge) => `${edge.vertex_ids.join('–')}（#${edge.chain_id} ${chainClasses[edge.classification] || edge.classification}）`).join(', ') || '无'}\n注意：连续覆盖可能由多条自动链拼成，不代表已追踪成完整一条线。` : '当前参考线没有有效对比，或已编辑；需重新生成诊断，不能沿用旧评估。';
+  dirty = true;
+}
+function updateTraceControls() {
+  const choices = traceReport?.chains.filter(matchesFilters) || [];
+  $('chainSelect').replaceChildren(...choices.map((chain) => new Option(`#${chain.id} · ${chain.confidence.toFixed(3)} · ${chain.edge_ids.length} 边 · ${chainClasses[chain.classification]}`, chain.id)));
+  $('chainSelect').disabled = !choices.length;
+  const best = currentComparison()?.best_chain_id;
+  if (choices.some((chain) => chain.id === best)) $('chainSelect').value = String(best);
+  renderTrace();
+}
+function renderComparisonTable() {
+  $('comparisonRows').replaceChildren(...(traceReport?.evaluation?.references || []).map((entry) => {
+    const row = document.createElement('tr');
+    const cell = document.createElement('td');
+    const button = document.createElement('button');
+    const index = state.paths.findIndex((path) => path.id === entry.reference_id);
+    button.textContent = index >= 0 ? state.paths[index].name : entry.reference_id;
+    button.disabled = index < 0;
+    button.onclick = () => { active = index; refresh(); };
+    cell.append(button); row.append(cell);
+    const valid = index >= 0 && state.paths[index].review_status === 'confirmed' && JSON.stringify(state.paths[index].vertex_ids) === JSON.stringify(entry.reference_vertex_ids);
+    for (const value of valid ? [`${entry.matched_edge_count}/${entry.reference_edge_count}`, entry.longest_contiguous_match_edges, entry.best_chain_overlap_edges] : ['已失效', '—', '—']) {
+      const td = document.createElement('td'); td.textContent = String(value); row.append(td);
+    }
+    return row;
+  }));
+}
+$('loadTrace').onclick = async () => {
+  const generation = ++traceGeneration;
+  const stage = $('traceStage').value;
+  try {
+    const file = stage === 'P2' ? 'network.json' : 'structure.json';
+    const response = await fetch(`./${file}`);
+    if (generation !== traceGeneration) return;
+    if (!response.ok) throw new Error(`请先生成 ${file}`);
+    const report = await response.json();
+    if (generation !== traceGeneration) return;
+    if ((stage === 'P2') !== (report.stage === 'P2')) throw new Error('诊断阶段不匹配');
+    if (report.model_sha256 !== digest || report.vertex_index_base !== 0 || !Array.isArray(report.chains) || !Array.isArray(report.edges)) throw new Error('追踪模型哈希或索引约定不匹配');
+    if (new Set(report.chains.map((chain) => chain.id)).size !== report.chains.length) throw new Error('重复边链编号');
+    for (const chain of report.chains) {
+      const featureKeys = stage === 'P2' ? ['mean_field_alignment_deg', 'max_field_alignment_deg', 'max_turn_deg', 'completion_edge_count'] : ['continuity', 'long_range_consistency', 'parallel_support', 'diagonal_support'];
+      if (pathError(chain) || !Number.isInteger(chain.id) || !Object.hasOwn(chainClasses, chain.classification) || !Number.isFinite(chain.confidence) || chain.confidence < 0 || chain.confidence > 1 || !Array.isArray(chain.edge_ids) || chain.edge_ids.length !== chain.vertex_ids.length - 1 || !Array.isArray(chain.termination_reasons) || chain.termination_reasons.length !== 2 || !chain.termination_reasons.every((reason) => typeof reason === 'string') || !featureKeys.every((key) => Number.isFinite(chain.features?.[key]))) throw new Error('非法自动边链或诊断字段缺失');
+      for (let i = 0; i < chain.edge_ids.length; i++) if (edgeKey(...report.edges[chain.edge_ids[i]].vertex_ids) !== edgeKey(chain.vertex_ids[i], chain.vertex_ids[i + 1])) throw new Error('自动边编号与路径不一致');
+    }
+    if (stage === 'P2') {
+      const validVertex = (id) => Number.isInteger(id) && id >= 0 && id < points.length;
+      const validVector = (vector) => Array.isArray(vector) && vector.length === 3 && vector.every(Number.isFinite);
+      if (!Array.isArray(report.field) || !Array.isArray(report.graph?.junctions) || !Array.isArray(report.graph?.segments) || !Array.isArray(report.graph?.families) || !Array.isArray(report.singularities)) throw new Error('P2 方向场 / 图数据缺失');
+      for (const sample of report.field) if (!validVertex(sample.vertex_id) || !validVector(sample.normal) || !Array.isArray(sample.directions) || sample.directions.length !== 2 || !sample.directions.every(validVector) || !Number.isFinite(sample.confidence) || sample.confidence < 0 || sample.confidence > 1) throw new Error('非法 P2 方向场');
+      for (const entry of report.graph.junctions) if (!validVertex(entry.vertex_id) || !Array.isArray(entry.edge_ids) || !Number.isFinite(entry.confidence)) throw new Error('非法 P2 交汇点');
+      for (const entry of report.singularities) if (!Array.isArray(entry.vertex_ids) || entry.vertex_ids.length < 3 || !entry.vertex_ids.every(validVertex) || !Number.isFinite(entry.confidence) || !Number.isFinite(entry.cross_index)) throw new Error('非法 P2 奇点');
+    }
+    traceReport = report;
+    const summary = report.summary;
+    const evaluation = report.evaluation;
+    $('traceInfo').textContent = `${summary.edge_count} 条原网格边 → ${summary.chain_count} 条边链\n结构候选 ${summary.chain_classification_counts.structure_candidate || 0}；不确定 ${summary.chain_classification_counts.uncertain || 0}；短碎线 ${summary.chain_classification_counts.short_fragment || 0}\n${evaluation ? `固定参考集覆盖 ${evaluation.matched_annotated_edge_count}/${evaluation.annotated_edge_count}；另有 ${evaluation.unreviewed_candidate_edge_count} 条候选边尚未标注` : '无参考线评估'}\n这是边链计数，不是面片数。`;
+    updateNetworkControls(); renderComparisonTable(); updateTraceControls();
+  } catch (error) {
+    if (generation !== traceGeneration) return;
+    traceReport = null;
+    updateNetworkControls(); renderComparisonTable(); updateTraceControls();
+    $('traceInfo').textContent = `载入失败：${error.message}`;
+  }
+};
+$('traceStage').onchange = () => {
+  ++traceGeneration;
+  traceReport = null;
+  $('loadTrace').textContent = `载入 ${$('traceStage').value} 追踪结果`;
+  $('traceInfo').textContent = '尚未载入当前阶段；切换阶段已清除上一阶段显示。';
+  updateNetworkControls(); renderComparisonTable(); updateTraceControls();
+};
+$('familyFilter').onchange = updateTraceControls;
+for (const id of ['showField', 'showJunctions', 'showSingularities']) $(id).onchange = renderNetwork;
+$('chainFilter').onchange = updateTraceControls;
+$('chainSelect').onchange = renderTrace;
+$('showAllChains').onchange = renderTrace;
+$('showTrace').onchange = renderTrace;
+
+function validatePartitionReport(report) {
+  const record = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
+  const require = (condition, message) => { if (!condition) throw new Error(`P3 ${message}`); };
+  const index = (value, size) => Number.isSafeInteger(value) && value >= 0 && value < size;
+  const nonnegative = (value) => Number.isFinite(value) && value >= 0;
+  const count = (value) => Number.isSafeInteger(value) && value >= 0;
+  const confidence = (value) => nonnegative(value) && value <= 1;
+  const unique = (values) => new Set(values).size === values.length;
+  const sameSet = (actual, expected) => actual.length === expected.length && unique(actual) && actual.every((value) => expected.includes(value));
+  const finiteTree = (value) => {
+    if (typeof value === 'number') require(Number.isFinite(value), '含非有限数值');
+    else if (value && typeof value === 'object') for (const entry of Object.values(value)) finiteTree(entry);
+  };
+  require(record(report) && report.schema_version === 1 && report.stage === 'P3', 'schema_version / stage 不匹配');
+  require(report.model_sha256 === digest && report.vertex_index_base === 0, '模型哈希或索引约定不匹配');
+  require(report.model_span_mm === 250, '物理跨度必须为 250 mm');
+  require(record(report.parameters) && Number.isSafeInteger(report.parameters.target_patch_count) && report.parameters.target_patch_count > 0, '软目标面片参数必须为正整数');
+  require(report.status === 'experimental_pending_network_review', '缺少实验性待评审状态');
+  finiteTree(report);
+  require(record(report.summary) && report.summary.working_face_count === faces.length && report.summary.target_patch_count === report.parameters.target_patch_count && report.summary.unfold_validation === 'not_run', '总统计或未展开验证状态不匹配');
+  require(record(report.comparison) && confidence(report.comparison.boundary_edge_jaccard) && count(report.comparison.changed_adjacency_count), '对照指标不合法');
+  const originalEdges = new Map();
+  faces.forEach((face, faceId) => face.forEach((u, i) => {
+    const key = edgeKey(u, face[(i + 1) % 3]);
+    if (!originalEdges.has(key)) originalEdges.set(key, []);
+    originalEdges.get(key).push(faceId);
+  }));
+  const roles = new Set(['topology_barrier', 'manual_seam', 'structural_boundary', 'structure_guide', 'tessellation', 'neutral']);
+  const indexes = {};
+  for (const name of ['structured', 'control']) {
+    const variant = report[name];
+    require(record(variant) && Array.isArray(variant.patches) && variant.patches.length > 0 && Array.isArray(variant.edges) && Array.isArray(variant.face_patch_ids), `${name} 分区数据缺失`);
+    const patchCount = variant.patches.length;
+    require(variant.face_patch_ids.length === 1998 && variant.face_patch_ids.every((id) => index(id, patchCount)), `${name} face_patch_ids 必须覆盖 1998 个面且为合法整数索引`);
+    require(record(variant.summary) && variant.summary.patch_count === patchCount && report.summary[`${name}_patch_count`] === patchCount, `${name} patch 统计不匹配`);
+    const patchMap = new Map(), edgeMap = new Map(), edgeKeys = new Set(), assignedFaces = new Set();
+    for (const patch of variant.patches) {
+      require(record(patch) && index(patch.id, patchCount) && !patchMap.has(patch.id), `${name} patch 编号重复或不在 0..N-1`);
+      require(['planar', 'curved'].includes(patch.kind) && confidence(patch.confidence), `${name} patch #${patch.id} 类型或置信度非法`);
+      require(Array.isArray(patch.face_ids) && patch.face_ids.length > 0 && patch.face_ids.every((id) => index(id, faces.length)) && unique(patch.face_ids), `${name} patch #${patch.id} 成员面非法`);
+      require(Array.isArray(patch.source_face_ids) && sameSet(patch.source_face_ids, patch.face_ids), `${name} patch #${patch.id} source_face_ids 必须与固定三角模型的 face_ids 对应`);
+      require(Array.isArray(patch.object_ids) && unique(patch.object_ids) && patch.object_ids.every((id) => typeof id === 'string' || count(id)), `${name} patch #${patch.id} object_ids 非法`);
+      require(Array.isArray(patch.boundary_loops) && Array.isArray(patch.guide_edge_ids) && patch.guide_edge_ids.every(count) && unique(patch.guide_edge_ids), `${name} patch #${patch.id} 边界或引导列表缺失`);
+      for (const faceId of patch.face_ids) {
+        require(!assignedFaces.has(faceId) && variant.face_patch_ids[faceId] === patch.id, `${name} 面 #${faceId} 重复归属或与 mapping 不一致`);
+        assignedFaces.add(faceId);
+      }
+      const d = patch.diagnostics;
+      require(record(d), `${name} patch #${patch.id} 缺少 diagnostics`);
+      for (const key of ['area_mm2', 'perimeter_mm', 'compactness', 'max_normal_deviation_deg', 'total_abs_angle_defect_deg', 'field_dispersion', 'planarity_max_distance_mm', 'planarity_max_normal_angle_deg']) require(nonnegative(d[key]), `${name} patch #${patch.id} ${key} 必须为有限非负数`);
+      require(d.max_normal_deviation_deg <= 180 && d.planarity_max_normal_angle_deg <= 180, `${name} patch #${patch.id} 法向角度超出范围`);
+      if (Object.hasOwn(d, 'context_abs_angle_defect_deg')) require(nonnegative(d.context_abs_angle_defect_deg), `${name} patch #${patch.id} 边界 / 邻域曲率非法`);
+      if (Object.hasOwn(d, 'interior_vertex_count')) require(count(d.interior_vertex_count), `${name} patch #${patch.id} 片内顶点数非法`);
+      require((d.planar_hole_count === null || count(d.planar_hole_count)) && count(d.boundary_component_count) && Number.isSafeInteger(d.euler_characteristic) && (d.genus_estimate === null || count(d.genus_estimate)), `${name} patch #${patch.id} 拓扑数值诊断非法`);
+      require(Array.isArray(d.boundary_branch_vertex_ids) && d.boundary_branch_vertex_ids.every((id) => index(id, points.length)) && unique(d.boundary_branch_vertex_ids) && Array.isArray(d.topology_warnings) && d.topology_warnings.every((warning) => typeof warning === 'string') && d.unfold_validation === 'not_run' && typeof d.requires_opening_check === 'boolean', `${name} patch #${patch.id} 拓扑 / 展开诊断缺失`);
+      patchMap.set(patch.id, patch);
+    }
+    require(assignedFaces.size === faces.length, `${name} 成员面没有完整唯一覆盖工作模型`);
+    require(variant.edges.length === originalEdges.size, `${name} 必须提供全部原工作边`);
+    for (const edge of variant.edges) {
+      require(record(edge) && count(edge.id) && !edgeMap.has(edge.id), `${name} 原边 id 非法或重复`);
+      require(Array.isArray(edge.vertex_ids) && edge.vertex_ids.length === 2 && edge.vertex_ids.every((id) => index(id, points.length)), `${name} 原边 #${edge.id} 顶点非法`);
+      const key = edgeKey(...edge.vertex_ids), adjacent = originalEdges.get(key);
+      require(adjacent && !edgeKeys.has(key), `${name} 原边 #${edge.id} 不属于模型或重复`);
+      require(Array.isArray(edge.face_ids) && sameSet(edge.face_ids, adjacent), `${name} 原边 #${edge.id} 邻接面不匹配`);
+      const owners = [...new Set(adjacent.map((id) => variant.face_patch_ids[id]))];
+      require(Array.isArray(edge.patch_ids) && sameSet(edge.patch_ids, owners), `${name} 原边 #${edge.id} patch 归属不匹配`);
+      require(typeof edge.status === 'string' && edge.status.length > 0 && roles.has(edge.role) && confidence(edge.confidence) && typeof edge.is_partition_boundary === 'boolean', `${name} 原边 #${edge.id} 诊断字段非法`);
+      require(edge.is_partition_boundary === (owners.length > 1 || adjacent.length !== 2), `${name} 原边 #${edge.id} 分区边界标记不匹配`);
+      edgeMap.set(edge.id, edge); edgeKeys.add(key);
+    }
+    for (const patch of variant.patches) {
+      const coveredBoundary = new Set();
+      require(patch.diagnostics.boundary_component_count === patch.boundary_loops.length, `${name} patch #${patch.id} 边界环数量不匹配`);
+      for (const loop of patch.boundary_loops) {
+        require(record(loop) && Array.isArray(loop.vertex_ids) && loop.vertex_ids.length >= 4 && loop.vertex_ids.every((id) => index(id, points.length)) && loop.vertex_ids[0] === loop.vertex_ids.at(-1) && Array.isArray(loop.edge_ids) && loop.edge_ids.length === loop.vertex_ids.length - 1 && nonnegative(loop.length_mm) && ['outer', 'hole', 'unknown'].includes(loop.planar_role), `${name} patch #${patch.id} 边界闭环格式非法`);
+        for (let i = 0; i < loop.edge_ids.length; i++) {
+          const edge = edgeMap.get(loop.edge_ids[i]);
+          require(count(loop.edge_ids[i]) && edge && edge.is_partition_boundary && edge.patch_ids.includes(patch.id) && !coveredBoundary.has(edge.id) && edgeKey(...edge.vertex_ids) === edgeKey(loop.vertex_ids[i], loop.vertex_ids[i + 1]), `${name} patch #${patch.id} 闭环边序列与原边不一致或重复`);
+          coveredBoundary.add(edge.id);
+        }
+      }
+      require(variant.edges.filter((edge) => edge.is_partition_boundary && edge.patch_ids.includes(patch.id)).every((edge) => coveredBoundary.has(edge.id)), `${name} patch #${patch.id} 边界环遗漏原边`);
+      for (const id of patch.guide_edge_ids) {
+        const edge = edgeMap.get(id);
+        require(edge && edge.role === 'structure_guide' && !edge.is_partition_boundary && edge.patch_ids.length === 1 && edge.patch_ids[0] === patch.id, `${name} patch #${patch.id} 引导必须是本片内部结构原边`);
+      }
+    }
+    indexes[name] = { patches: patchMap, edges: edgeMap };
+  }
+  return indexes;
+}
+function partitionVisible() { return Boolean(partitionReport && $('showPartitions').checked); }
+function selectedPatch() { return partitionIndexes?.[$('partitionVariant').value]?.patches.get(Number($('patchSelect').value)) || null; }
+function syncPartitionVisibility() {
+  const visible = partitionVisible();
+  partitionLayer.visible = visible;
+  patchGuideLayer.visible = visible && $('showPatchGuides').checked;
+  if (visible && partitionReferenceVisibility === null) { partitionReferenceVisibility = lines.visible; lines.visible = false; }
+  else if (!visible && partitionReferenceVisibility !== null) { lines.visible = partitionReferenceVisibility; partitionReferenceVisibility = null; }
+  if (!visible && $('hover').textContent.startsWith('P3 ')) $('hover').textContent = 'Shift + 点击顶点追加参考线';
+  dirty = true;
+}
+function clearPartitionState(message) {
+  partitionReport = partitionIndexes = null;
+  partitionGesture = null; hoverFaceId = null;
+  clearLayer(partitionLayer); clearLayer(patchGuideLayer);
+  $('partitionVariant').value = 'structured';
+  $('patchSelect').replaceChildren(); $('patchRows').replaceChildren();
+  for (const id of ['partitionVariant', 'patchSelect', 'showPartitions', 'showPatchGuides']) $(id).disabled = true;
+  $('showPartitions').checked = $('showPatchGuides').checked = false;
+  $('partitionInfo').textContent = message;
+  $('patchInfo').textContent = '';
+  syncPartitionVisibility();
+}
+function partitionSegments(edges, selected, guides = false) {
+  if (!edges.length) return;
+  const geometry = new THREE.BufferGeometry().setFromPoints(edges.flatMap((edge) => edge.vertex_ids.map((id) => points[id])));
+  const material = selected || guides
+    ? new THREE.LineDashedMaterial({ color: selected ? '#d95926' : '#a8b3c2', dashSize: selected ? 2.5 : 1.3, gapSize: selected ? 1.8 : 1.5, depthTest: false, transparent: true, opacity: selected ? 1 : .65 })
+    : new THREE.LineBasicMaterial({ color: '#a8b3c2', depthTest: false, transparent: true, opacity: .5 });
+  const object = new THREE.LineSegments(geometry, material);
+  if (selected || guides) object.computeLineDistances();
+  object.userData.kind = guides ? 'patchGuides' : selected ? 'selectedPatchBoundary' : 'partitionBoundaries';
+  object.renderOrder = guides ? 11 : selected ? 13 : 9;
+  (guides ? patchGuideLayer : partitionLayer).add(object);
+}
+function updatePatchInfo() {
+  const patch = selectedPatch();
+  if (!patch) { $('patchInfo').textContent = ''; return; }
+  const d = patch.diagnostics;
+  $('patchInfo').textContent = `patch #${patch.id} · ${patch.kind}（${patch.kind === 'planar' ? '平面候选' : '曲面候选'}）· 置信度 ${patch.confidence.toFixed(3)}\n${patch.face_ids.length} 个工作面 / ${patch.source_face_ids.length} 个源面；对象 ${patch.object_ids.join(', ') || '未标记'}\n面积 ${d.area_mm2.toFixed(2)} mm²；周长 ${d.perimeter_mm.toFixed(2)} mm；紧致度 ${d.compactness.toFixed(3)}\n最大法向偏差 ${d.max_normal_deviation_deg.toFixed(2)}°；场离散 ${d.field_dispersion.toFixed(3)}\n片内完整 fan 绝对角亏 ${d.total_abs_angle_defect_deg.toFixed(2)}°${d.interior_vertex_count === undefined ? '' : `（片内顶点 ${d.interior_vertex_count}）`}${d.context_abs_angle_defect_deg === undefined ? '' : `\n边界 / 邻域曲率 ${d.context_abs_angle_defect_deg.toFixed(2)}°（仅上下文软证据，不代表已不可展）`}\n平面距离偏差 ${d.planarity_max_distance_mm.toFixed(3)} mm；平面法向偏差 ${d.planarity_max_normal_angle_deg.toFixed(2)}°\n边界分量 ${d.boundary_component_count}；闭环 ${patch.boundary_loops.length}（outer ${patch.boundary_loops.filter((loop) => loop.planar_role === 'outer').length} / hole ${patch.boundary_loops.filter((loop) => loop.planar_role === 'hole').length}）；平面孔洞 ${d.planar_hole_count ?? '未知'}\nEuler χ ${d.euler_characteristic}；genus ${d.genus_estimate ?? '未知'}；引导 ${patch.guide_edge_ids.length} 条\n边界分支顶点：${d.boundary_branch_vertex_ids.join(', ') || '无'}\n拓扑警告：${d.topology_warnings.join('；') || '无'}\n开口检查：${d.requires_opening_check ? '需要' : '仍须人工评审'}；展开验证：${d.unfold_validation}（未运行）。不是已确认制造面片。`;
+  for (const row of $('patchRows').children) row.setAttribute('aria-selected', String(Number(row.dataset.patchId) === patch.id));
+}
+function renderPartitions() {
+  clearLayer(partitionLayer); clearLayer(patchGuideLayer);
+  const patch = selectedPatch();
+  if (partitionReport && patch) {
+    const variant = partitionReport[$('partitionVariant').value];
+    const positions = patch.face_ids.flatMap((id) => faces[id].flatMap((vertexId) => points[vertexId].toArray()));
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+    const highlight = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({ color: '#3987e5', side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
+    highlight.userData.patchId = patch.id; highlight.userData.kind = 'selectedPatchSurface'; highlight.renderOrder = 2;
+    partitionLayer.add(highlight);
+    const boundaries = variant.edges.filter((edge) => edge.is_partition_boundary);
+    partitionSegments(boundaries.filter((edge) => !edge.patch_ids.includes(patch.id)), false);
+    partitionSegments(boundaries.filter((edge) => edge.patch_ids.includes(patch.id)), true);
+    const edges = partitionIndexes[$('partitionVariant').value].edges;
+    partitionSegments(patch.guide_edge_ids.map((id) => edges.get(id)).filter((edge) => !edge.is_partition_boundary), false, true);
+  }
+  updatePatchInfo(); syncPartitionVisibility();
+}
+function selectPatch(id) {
+  if (!partitionIndexes?.[$('partitionVariant').value]?.patches.has(id)) return;
+  $('patchSelect').value = String(id); renderPartitions();
+}
+function updatePartitionControls() {
+  if (!partitionReport) return;
+  const name = $('partitionVariant').value, variant = partitionReport[name];
+  const patches = [...variant.patches].sort((a, b) => a.id - b.id);
+  for (const id of ['partitionVariant', 'patchSelect', 'showPartitions', 'showPatchGuides']) $(id).disabled = false;
+  $('patchSelect').replaceChildren(...patches.map((patch) => new Option(`#${patch.id} · ${patch.kind} · ${patch.face_ids.length} 面 · ${patch.confidence.toFixed(3)}`, patch.id)));
+  $('patchRows').replaceChildren(...patches.map((patch) => {
+    const row = document.createElement('tr');
+    row.dataset.patchId = String(patch.id); row.tabIndex = 0;
+    row.setAttribute('aria-label', `选择 patch #${patch.id} ${patch.kind}`);
+    for (const value of [`#${patch.id}`, patch.kind, patch.face_ids.length, patch.confidence.toFixed(3), patch.diagnostics.boundary_component_count]) {
+      const cell = document.createElement('td'); cell.textContent = String(value); row.append(cell);
+    }
+    row.onclick = () => selectPatch(patch.id);
+    row.onkeydown = (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectPatch(patch.id); } };
+    return row;
+  }));
+  const s = partitionReport.summary, c = partitionReport.comparison;
+  $('partitionInfo').textContent = `实验警告：${partitionReport.status}\n等待结构网络评审；展开验证 ${s.unfold_validation}（未运行）。不是切缝、已确认制造面片或可直接展开的岛面。P3 不会确认或修改 P0 参考线。\n当前 ${name}：${variant.summary.patch_count} 个 patch（planar ${patches.filter((patch) => patch.kind === 'planar').length} / curved ${patches.filter((patch) => patch.kind === 'curved').length}）\n${s.working_face_count} 个工作面；目标 ${s.target_patch_count}；structured ${s.structured_patch_count} / control ${s.control_patch_count}\n边界原边 Jaccard ${c.boundary_edge_jaccard.toFixed(3)}；改变邻接数 ${c.changed_adjacency_count}。置信度是启发式分数，不是概率。`;
+  renderPartitions();
+}
+$('loadPartitions').onclick = async () => {
+  const generation = ++partitionGeneration;
+  clearPartitionState('正在载入并完整验证 partitions.json…');
+  try {
+    const response = await fetch('./partitions.json', { cache: 'no-store' });
+    if (generation !== partitionGeneration) return;
+    if (!response.ok) throw new Error('请先生成 partitions.json');
+    const report = await response.json();
+    if (generation !== partitionGeneration) return;
+    const indexes = validatePartitionReport(report);
+    if (generation !== partitionGeneration) return;
+    partitionReport = report; partitionIndexes = indexes;
+    $('showPartitions').checked = true;
+    updatePartitionControls();
+  } catch (error) {
+    if (generation !== partitionGeneration) return;
+    clearPartitionState(`载入失败：${error.message}\n全部 P3 状态已清除；P0 / P1 / P2 不变。`);
+  }
+};
+$('clearPartitions').onclick = () => { ++partitionGeneration; clearPartitionState('已清空 P3（包含未完成请求）。实验分区未进行展开验证。'); };
+$('partitionVariant').onchange = updatePartitionControls;
+$('patchSelect').onchange = renderPartitions;
+$('showPartitions').onchange = syncPartitionVisibility;
+$('showPatchGuides').onchange = syncPartitionVisibility;
+
+function invalidateApproval() {
+  delete state.approval;
+  state.annotation_note = 'Local review draft; the prior file-level approval no longer applies after edits or imports.';
+}
+function refresh() {
+  state.annotation_status = state.paths.length > 0 && state.paths.every((path) => path.review_status !== 'candidate') ? 'reviewed' : 'awaiting_user_review';
+  $('pathSelect').replaceChildren(...state.paths.map((path, index) => new Option(`${path.name} [${path.review_status}]`, index)));
+  $('pathSelect').value = String(active);
+  $('pathName').value = current()?.name || '';
+  $('indices').value = current()?.vertex_ids.join(', ') || '';
+  const error = current() ? pathError(current()) : '尚无候选线';
+  $('confirm').disabled = Boolean(error);
+  const confirmed = state.paths.filter((path) => path.review_status === 'confirmed').length;
+  $('status').textContent = `SHA-256 已核对\n1,001 顶点 / 1,998 三角面 / 最大跨度 250 mm\n候选及核对记录 ${state.paths.length} 条；已确认 ${confirmed} 条\n${error || `当前线合法；状态 ${current().review_status}`}\n导出前的变更仅在当前页面内存中。`;
+  renderPaths();
+  if (traceReport) { renderComparisonTable(); updateTraceControls(); }
+}
+function apply() {
+  if (!current()) return;
+  const tokens = $('indices').value.trim();
+  current().vertex_ids = tokens ? tokens.split(/[\s,]+/).map(Number) : [];
+  current().name = $('pathName').value.trim() || current().id;
+  current().review_status = 'candidate';
+  delete current().reviewed_by;
+  delete current().review_method;
+  invalidateApproval();
+  refresh();
+}
+function drawPatchLabel(context) {
+  const patch = partitionVisible() && selectedPatch();
+  if (!patch) return;
+  const anchor = new THREE.Vector3();
+  for (const id of patch.face_ids) for (const vertexId of faces[id]) anchor.add(points[vertexId]);
+  anchor.divideScalar(patch.face_ids.length * 3).project(camera);
+  if (Math.abs(anchor.x) > 1 || Math.abs(anchor.y) > 1 || anchor.z < -1 || anchor.z > 1) return;
+  const text = `P3 · #${patch.id} · ${patch.kind}`;
+  context.font = 'bold 12px system-ui'; context.textAlign = 'center';
+  const width = context.measureText(text).width + 16;
+  const x = Math.max(width / 2 + 4, Math.min(labels.width - width / 2 - 4, (anchor.x + 1) * labels.width / 2));
+  const y = Math.max(16, Math.min(labels.height - 16, (1 - anchor.y) * labels.height / 2));
+  context.fillStyle = '#142238'; context.fillRect(x - width / 2, y - 12, width, 24);
+  context.strokeStyle = '#3987e5'; context.strokeRect(x - width / 2, y - 12, width, 24);
+  context.fillStyle = '#ffffff'; context.fillText(text, x, y + 4);
+}
+function drawLabels() {
+  const context = labels.getContext('2d');
+  context.clearRect(0, 0, labels.width, labels.height);
+  drawPatchLabel(context);
+  if (!$('showIds').checked) return;
+  const direction = camera.position.clone().sub(controls.target).normalize();
+  const normals = geometry.getAttribute('normal');
+  context.font = '11px monospace'; context.textAlign = 'center';
+  points.forEach((point, index) => {
+    if (point.z < Number($('zMin').value) || point.z > Number($('zMax').value)) return;
+    if (new THREE.Vector3().fromBufferAttribute(normals, index).dot(direction) < .25) return;
+    const p = point.clone().project(camera);
+    if (Math.abs(p.x) > 1 || Math.abs(p.y) > 1) return;
+    const x = (p.x + 1) * labels.width / 2, y = (1 - p.y) * labels.height / 2;
+    context.fillStyle = '#0c1829'; context.fillRect(x - 12, y - 7, 25, 13);
+    context.fillStyle = '#ffffff'; context.fillText(String(index), x, y + 3);
+  });
+}
+function hit(event) {
+  const rect = renderer.domElement.getBoundingClientRect();
+  pointer.set((event.clientX - rect.left) / rect.width * 2 - 1, 1 - (event.clientY - rect.top) / rect.height * 2);
+  raycaster.setFromCamera(pointer, camera);
+  const intersection = raycaster.intersectObject(surface)[0];
+  hoverFaceId = intersection?.faceIndex ?? null;
+  if (!intersection) return null;
+  return [intersection.face.a, intersection.face.b, intersection.face.c].sort((a, b) => points[a].distanceToSquared(intersection.point) - points[b].distanceToSquared(intersection.point))[0];
+}
+renderer.domElement.addEventListener('pointerdown', (event) => {
+  if (event.isPrimary === false) { if (partitionGesture) partitionGesture.dragged = true; return; }
+  partitionGesture = event.button === 0 ? { x: event.clientX, y: event.clientY, dragged: false } : null;
+});
+renderer.domElement.addEventListener('pointercancel', () => { partitionGesture = null; });
+renderer.domElement.addEventListener('pointermove', (event) => {
+  if (partitionGesture && Math.hypot(event.clientX - partitionGesture.x, event.clientY - partitionGesture.y) > 5) partitionGesture.dragged = true;
+  hoverId = hit(event);
+  if (partitionVisible() && hoverFaceId !== null) {
+    const patchId = partitionReport[$('partitionVariant').value].face_patch_ids[hoverFaceId];
+    const patch = partitionIndexes[$('partitionVariant').value].patches.get(patchId);
+    $('hover').textContent = `P3 ${$('partitionVariant').value} · 面 #${hoverFaceId} · patch #${patchId} · ${patch.kind} · 顶点 ${hoverId}${event.shiftKey ? ' · Shift：编辑 P0 参考线' : ' · 点击选择 patch'} `;
+    return;
+  }
+  raycaster.params.Line.threshold = 1.5;
+  raycaster.params.Points.threshold = 1.5;
+  const diagnosticHit = raycaster.intersectObjects(graphLayer.children)[0];
+  const diagnostic = diagnosticHit?.object.userData.diagnostics[diagnosticHit.index];
+  if (diagnostic) {
+    $('hover').textContent = diagnosticHit.object.userData.kind === 'junction' ? `P2 ${diagnostic.kind} · 顶点 ${diagnostic.vertex_id} · ${diagnostic.edge_ids.length} 边 · 证据 ${diagnostic.confidence.toFixed(3)}` : `P2 奇点诊断 · 面 ${diagnostic.face_id} · 指数 ${diagnostic.cross_index} · 证据 ${diagnostic.confidence.toFixed(3)}`;
+    return;
+  }
+  const traceHit = traceLayer.visible ? raycaster.intersectObjects(traceLayer.children).find((hit) => hit.object.userData.chainId !== undefined) : null;
+  const chain = traceHit && traceReport.chains.find((entry) => entry.id === traceHit.object.userData.chainId);
+  $('hover').textContent = chain ? `自动边链 #${chain.id} · ${chainClasses[chain.classification]} · 置信度 ${chain.confidence.toFixed(3)}` : hoverId === null ? 'Shift + 点击顶点追加参考线' : `顶点 ${hoverId} · mm ${points[hoverId].toArray().map((v) => v.toFixed(2)).join(', ')}`;
+});
+renderer.domElement.addEventListener('click', (event) => {
+  if (!event.shiftKey) {
+    const gesture = partitionGesture; partitionGesture = null;
+    if (!partitionVisible() || !gesture || gesture.dragged || event.button !== 0 || Math.hypot(event.clientX - gesture.x, event.clientY - gesture.y) > 5) return;
+    hit(event);
+    if (hoverFaceId !== null) selectPatch(partitionReport[$('partitionVariant').value].face_patch_ids[hoverFaceId]);
+    return;
+  }
+  partitionGesture = null;
+  if (!current()) return;
+  const id = hit(event);
+  if (id === null) return;
+  const tokens = $('indices').value.trim();
+  $('indices').value = tokens ? `${tokens}, ${id}` : String(id);
+  apply();
+});
+$('new').onclick = () => { active = state.paths.length; state.paths.push({ id: `manual-${active + 1}`, name: `新参考线 ${active + 1}`, family: 'unspecified', review_status: 'candidate', vertex_ids: [] }); invalidateApproval(); refresh(); };
+$('update').onclick = apply;
+$('indices').onchange = apply;
+$('pathName').onchange = apply;
+$('pathSelect').onchange = () => { active = Number($('pathSelect').value); refresh(); };
+$('confirm').onclick = () => { if (!current() || pathError(current())) return; current().review_status = 'confirmed'; current().reviewed_by = 'user'; current().review_method = 'review_page'; invalidateApproval(); refresh(); };
+$('reject').onclick = () => { if (!current()) return; current().review_status = 'rejected'; current().reviewed_by = 'user'; current().review_method = 'review_page'; invalidateApproval(); refresh(); };
+$('wire').onchange = () => { wire.visible = $('wire').checked; dirty = true; };
+for (const id of ['showIds', 'zMin', 'zMax']) $(id).onchange = () => { dirty = true; };
+for (const button of document.querySelectorAll('[data-view]')) button.onclick = () => preset(button.dataset.view);
+$('export').onclick = () => {
+  if (state.paths.some((path) => pathError(path))) { $('status').textContent = '存在空线或非法路径，请修正后再导出。'; return; }
+  const output = structuredClone(state);
+  output.annotation_status = output.paths.length > 0 && output.paths.every((path) => path.review_status !== 'candidate') ? 'reviewed' : 'awaiting_user_review';
+  const url = URL.createObjectURL(new Blob([JSON.stringify(output, null, 2) + '\n'], { type: 'application/json' }));
+  const link = document.createElement('a'); link.href = url; link.download = 'qem-v1-reference-review.json'; link.click(); URL.revokeObjectURL(url);
+};
+$('import').onchange = async () => {
+  try {
+    const imported = JSON.parse(await $('import').files[0].text());
+    if (imported.model_sha256 !== digest || imported.vertex_index_base !== 0 || !Array.isArray(imported.paths)) throw new Error('模型哈希或索引约定不匹配');
+    for (const path of imported.paths) {
+      const error = pathError(path);
+      if (error || !['candidate', 'confirmed', 'rejected'].includes(path.review_status) || typeof path.name !== 'string') throw new Error(error || '标注格式不合法');
+    }
+    state.paths = imported.paths; active = 0; invalidateApproval(); refresh();
+  } catch (error) { $('status').textContent = `导入失败：${error.message}`; }
+};
+controls.addEventListener('change', () => { dirty = true; });
+window.addEventListener('resize', resize);
+window.__P0_REVIEW__ = { vertices, points, faces, state, camera, edgeSet, pathError, traceLayer, fieldLayer, graphLayer, get traceReport() { return traceReport; }, partitionLayer, patchGuideLayer, get partitionReport() { return partitionReport; } };
+preset('top'); refresh();
+$('hover').textContent = 'Shift + 点击顶点追加参考线';
+renderer.setAnimationLoop(() => { if (!dirty) return; renderer.render(scene, camera); drawLabels(); dirty = false; });
+</script>
+</body>
+</html>

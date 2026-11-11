@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liquid Glass V2 · 图像折射版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#030508;color:#fff;font-family:Arial,"Microsoft YaHei",sans-serif}button,textarea,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #a5d7ff;outline-offset:4px}nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:25px 5vw;font-size:14px}.logo{font-weight:800;letter-spacing:3px}.logo span{color:#96b6d7}nav a{color:#b1bac5;text-decoration:none}main{position:relative;min-height:750px;height:calc(100svh - 78px);overflow:hidden;display:grid;place-items:center;padding:50px 24px 120px}canvas,.fallback{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.fallback{background:radial-gradient(ellipse at 50% 85%,#172a40 0,transparent 55%),radial-gradient(circle at 12% 20%,#d9eaff 1px,transparent 2px),radial-gradient(circle at 80% 65%,#9eb8d8 1px,transparent 2px);background-size:auto,127px 113px,191px 149px}.content{position:relative;z-index:1;width:min(100%,850px);text-align:center}.badge{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;background:#06090ba0;border:1px solid #ffffff24;border-radius:99px;color:#dbe0e6;font-size:13px}.badge span{color:#7e8896}h1{font-size:clamp(36px,5vw,66px);line-height:1.06;letter-spacing:-.055em;margin:28px -20px 22px;font-weight:800}h1 span{display:block}.intro{color:#bfc5cf;line-height:1.65;font-size:16px;max-width:590px;margin:0 auto 38px}.prompt-wrap{position:relative;text-align:left;border-radius:28px}.glass{position:relative;border-radius:inherit;overflow:hidden;background:linear-gradient(180deg,#020407ee,#020407b8);border:1px solid #c5defb42;box-shadow:inset 0 1px 2px #ffffff50,inset 0 -1px 3px #badfff55,0 0 22px #9bcfff0f;padding:19px;backdrop-filter:url(#glass-filter);-webkit-backdrop-filter:url(#glass-filter)}textarea{display:block;width:100%;height:100px;resize:none;border:0;outline:0;background:transparent;color:#fff;line-height:1.5;font-size:17px}textarea::placeholder{color:#7d8590}.actions{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:10px}.secondary{border:1px solid #ffffff21;border-radius:99px;background:#080b0ec0;color:#c8d0da;padding:10px 15px;font-size:13px}.primary{border:0;border-top:2px solid white;border-radius:99px;padding:13px 21px;color:#101820;background:linear-gradient(#fff,#c9dcf5);font-weight:700}.primary:hover{filter:brightness(1.1)}.primary span{margin-left:16px}.streak{position:absolute;inset:-3px;border-radius:31px;padding:2px;pointer-events:none;background:conic-gradient(from var(--angle),transparent 0deg,#91caff55 20deg,#fff 24deg,transparent 28deg,transparent 115deg,#c6e4ff 130deg,transparent 136deg,transparent 255deg,#fff 265deg,transparent 272deg);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);filter:drop-shadow(0 0 4px #bde4ff);animation:orbit 8s linear infinite,shimmer 1.6s ease-in-out infinite}.note{font-size:11px;color:#697787;margin-top:22px;letter-spacing:1px}.tools{position:absolute;z-index:2;bottom:25px;left:0;width:100%;display:flex;justify-content:center;gap:18px;align-items:center;flex-wrap:wrap;font-size:12px;color:#94a3b6}.tools button{background:#0a101bc9;color:#ced9e6;border:1px solid #ffffff20;border-radius:7px;padding:8px 12px}.tools label{display:flex;align-items:center;gap:8px}.tools input{width:90px;accent-color:#b7d9ff}#status{min-height:20px;font-size:13px;color:#b5d5ef;margin-top:18px}.svg-defs{position:absolute;width:0;height:0;overflow:hidden}@property --angle{syntax:"<angle>";inherits:false;initial-value:0deg}@keyframes orbit{to{--angle:360deg}}@keyframes shimmer{50%{opacity:.55}}@media(max-width:600px){main{min-height:680px;padding:35px 20px 140px}.intro{font-size:14px}h1{margin-left:0;margin-right:0}.glass{padding:15px}.primary{padding:12px 15px}.secondary{padding:9px 11px}.actions{gap:7px}.tools{gap:10px}.note{font-size:10px}}@media(prefers-reduced-motion:reduce){.streak{animation:none}}
+
+/* V2：向参考图收敛，保留黑底、宽字重和较薄玻璃边。 */
+body{background:#000}nav{padding:20px 30px;height:82px}.logo{letter-spacing:-1px;font-size:23px}.logo span{color:#c3a7fa}main{height:calc(100svh - 82px);min-height:720px;padding:65px 24px 115px}.content{width:min(100%,880px)}h1{font-size:clamp(32px,4.05vw,60px);font-weight:900;letter-spacing:-.055em;line-height:1.12;margin:28px -60px 24px;transform:scaleX(1.07)}.intro{margin-bottom:37px;font-size:17px;max-width:680px}.badge{background:#0009}.glass{background:linear-gradient(#000000ee,#000000c9);padding:17px;border-color:#d3e8ff38;box-shadow:inset 0 1px 1px #ffffff40,inset 0 -1px 2px #dcefff88,0 0 0 3px #a1ceff08,0 0 0 12px #8bb7e604,0 0 34px #b0dbff0d}textarea{height:96px;font-size:17px}.actions{margin-top:12px}.streak{inset:-2px;padding:1.5px;opacity:.8}.note{display:none}#status{margin-top:16px}.fallback{background-image:var(--background);background-size:cover;background-position:center}.tools{opacity:.65}.tools:hover{opacity:1}@media(max-width:600px){nav{padding:20px}.logo{font-size:18px}h1{margin-left:0;margin-right:0;transform:none}main{padding-top:40px;min-height:700px}.intro{font-size:14px}.content{width:100%}.tools{font-size:11px}.glass{padding:14px}}
+</style>
+</head>
+<body style="--background:url([BASE64_IMAGE])">
+<nav><div class="logo"><span>〽</span> liquid glass studio</div><a href="#controls">交互效果实验</a></nav>
+<main id="hero">
+<div class="fallback" aria-hidden="true"></div><canvas id="scene" aria-hidden="true"></canvas>
+<div class="content">
+<div class="badge">▶ &nbsp; Watch how it works <span>· 2:32</span></div>
+<h1><span>MAKE YOUR WEBSITE</span><span>LOOK DESIGNED.</span></h1>
+<p class="intro">Describe what you want. AI designs it, makes your images and videos, and<br> hands you the code.</p>
+<div class="prompt-wrap" id="panel"><div class="glass">
+<textarea id="prompt" aria-label="输入你的创意" placeholder="A website for my bakery in Lisbon"></textarea>
+<div class="actions"><button class="secondary" id="example">Browse designs</button><button class="primary" id="create">Start creating <span>→</span></button></div>
+</div><div class="streak"></div></div>
+<div class="note">3D STARFIELD &nbsp; / &nbsp; REFRACTION &nbsp; / &nbsp; CHROMATIC LIGHT</div>
+<div id="status" role="status" aria-live="polite"></div>
+</div>
+<div class="tools" id="controls"><button id="replay">↺ 重播入场</button><button id="pause">暂停动画</button><label>折射强度 <input id="strength" type="range" min="0" max="1.5" step="0.05" value="1"></label><label>流光 <input id="glow" type="checkbox" checked></label></div>
+</main>
+<svg class="svg-defs" aria-hidden="true"><defs>
+<!-- 中央为中性灰；圆角边缘形成连续位移。RGB 分通道合成模拟色散。 -->
+<filter id="glass-filter" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feImage id="displacement" width="100%" height="100%" preserveAspectRatio="none" result="map"/>
+<feDisplacementMap in="SourceGraphic" in2="map" scale="-22" xChannelSelector="R" yChannelSelector="B" result="r"/><feColorMatrix in="r" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+<feDisplacementMap in="SourceGraphic" in2="map" scale="-20" xChannelSelector="R" yChannelSelector="B" result="g"/><feColorMatrix in="g" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+<feDisplacementMap in="SourceGraphic" in2="map" scale="-18" xChannelSelector="R" yChannelSelector="B" result="b"/><feColorMatrix in="b" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+<feBlend in="red" in2="green" mode="screen" result="rg"/><feBlend in="rg" in2="blue" mode="screen"/>
+</filter></defs></svg>
+<script>
+'use strict';
+// 不依赖 Three.js 或 CDN：用原生 WebGL 实现同类的两遍渲染管线。
+const BACKGROUND='[BASE64_IMAGE]';
+const CONFIG={desktopStars:3500,mobileStars:1500,maxDpr:1.5,entrySeconds:4.4};
+const hero=document.querySelector('#hero'),panel=document.querySelector('#panel'),canvas=document.querySelector('#scene');
+const status=document.querySelector('#status'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+let reduced=motion.matches,paused=false,hover=0,hoverTarget=0,strength=1,time=0,entry=0,last=0,frame=0,destroyed=false;
+let mouse=[0,0],aim=[0,0],width=1,height=1,dpr=1,box=[0,0,0,0];
+const gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});
+const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+let render=()=>{},resizeGPU=()=>{},releaseGPU=()=>{};
+function shader(type,source){const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){const error=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(error)}return s}
+function program(v,f){const p=gl.createProgram(),vs=shader(gl.VERTEX_SHADER,v),fs=shader(gl.FRAGMENT_SHADER,f);gl.attachShader(p,vs);gl.attachShader(p,fs);gl.linkProgram(p);gl.deleteShader(vs);gl.deleteShader(fs);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));return p}
+function initialize(){
+const stars=program(`
+attribute vec3 aPosition;attribute vec3 aColor;attribute float aSize;
+uniform float uProgress,uTime,uHover,uAspect,uDpr;uniform vec2 uMouse;
+varying vec3 vColor;
+void main(){
+ float angle=uProgress*.72+uHover*.055;
+ float distance=mix(6000.,800.,uProgress)-uHover*170.;
+ vec3 camera=vec3(sin(angle)*distance, sin(uProgress*3.14159)*150.,-4500.+cos(angle)*distance);
+ vec3 forward=normalize(vec3(0.,0.,-4500.)-camera);
+ vec3 right=normalize(cross(forward,vec3(0.,1.,0.)));vec3 up=cross(right,forward);
+ vec3 p=aPosition-camera;
+ float z=dot(p,forward);vec2 xy=vec2(dot(p,right),dot(p,up));
+ xy+=vec2(uMouse.x*.13,uMouse.y*.09)*z;
+ xy+=vec2(sin(uTime*.15)*.006,cos(uTime*.12)*.004)*z;
+ float focal=1.8;
+ gl_Position=vec4(xy*vec2(focal/uAspect,focal),z*.999-40.,z);
+ gl_PointSize=clamp(aSize*1800./max(z,1.),.7,8.)*uDpr;
+ vColor=aColor*(.85+.15*sin(uTime*(.5+aSize)+aPosition.x));
+ if(z<40.){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=1.;}
+}`,`
+precision mediump float;varying vec3 vColor;
+void main(){vec2 p=(gl_PointCoord-.5)*2.;float r=dot(p,p);float a=exp(-r*7.)+.09*exp(-r*2.);gl_FragColor=vec4(vColor*a,a);}`);
+const lens=program(`attribute vec2 aPosition;varying vec2 vUv;void main(){vUv=aPosition*.5+.5;gl_Position=vec4(aPosition,0.,1.);}`,`
+precision highp float;varying vec2 vUv;uniform sampler2D uTexture;uniform vec2 uResolution;uniform vec4 uBox;uniform float uTime,uAmount,uHover,uProgress;uniform sampler2D uBackground;uniform vec2 uMouse;
+float roundedBox(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+
+// cover 采样 + 缓慢推进：图二是真实折射输入，避免“只显示在 Canvas 背后”。
+vec3 sampleStar(vec2 uv){
+ vec2 cover=vec2(1.);float aspect=uResolution.x/uResolution.y;float imageAspect=1280./731.;
+ if(aspect>imageAspect)cover.y=imageAspect/aspect;else cover.x=aspect/imageAspect;
+ float zoom=mix(1.,1.28,uProgress)+sin(uTime*.13)*.012+uHover*.035;
+ vec2 imageUv=(uv-.5)*cover/zoom+.5+uMouse*.018+vec2(sin(uTime*.045)*.008,cos(uTime*.039)*.006);
+ vec3 photo=texture2D(uBackground,clamp(imageUv,vec2(.001),vec2(.999))).rgb;
+ vec3 foreground=texture2D(uTexture,clamp(uv,vec2(.001),vec2(.999))).rgb;
+ return photo*1.8+foreground*.13;
+}
+void main(){
+ vec2 p=vUv*uResolution-uBox.xy;float edge=roundedBox(p,uBox.zw,28.);
+ vec2 direction=normalize(p/max(uBox.zw,vec2(1.))+vec2(.0001));
+ float horizon=max(uBox.w,24.);float impact=horizon+max(edge,0.);
+ float einstein=horizon+26.*(1.+uHover*.35);float source=impact-einstein*einstein/impact;
+ vec2 bent=(uBox.xy+p*.45+direction*source*1.8)/uResolution;
+ float influence=uAmount*(1.-smoothstep(45.,115.,edge));
+ vec2 uv=mix(vUv,bent,influence);
+ vec2 dispersion=direction/uResolution*1.4*influence;
+ vec3 light=vec3(sampleStar(uv+dispersion).r,sampleStar(uv).g,sampleStar(uv-dispersion).b);
+ // 切线采样将星点压成细小弧线，只在边界附近执行。
+ float ring=edge-1.;vec2 tangent=vec2(-direction.y,direction.x);
+ if(abs(ring)<3.&&uAmount>.01){vec3 arc=vec3(0.);
+ for(int i=-16;i<=16;i++){float k=float(i);float weight=exp(-pow(k/9.,2.));
+ for(int j=-1;j<=1;j++){vec2 ray=bent+(tangent*k*7.+direction*float(j)*18.*(1.+uHover*.35))/uResolution;arc+=sampleStar(ray)*weight;}}
+ float line=1.-smoothstep(.1,.8,abs(ring));
+ light+=arc*(line+exp(-abs(ring)/.6)*.3)*1.8*uAmount;}
+ float orbit=atan(direction.y,direction.x)+uTime*.48;
+ float flow=.25+pow(.5+.3*sin(orbit*2.)+.2*sin(orbit*5.),2.);
+ light+=vec3(.34,.57,.85)*exp(-max(edge,0.)/19.)*flow*.13*uAmount*smoothstep(-1.,2.,edge);
+ // 为文案留出安静区；框内背景压暗，内容由正常 HTML 负责。
+ vec2 quiet=(vUv-vec2(.5,.65))/vec2(.4,.32);
+ light*=mix(.12,1.,smoothstep(.15,1.,length(quiet)));
+ light*=mix(1.,smoothstep(-2.,2.,edge),min(uAmount,1.));
+ light=vec3(1.)-exp(-light);gl_FragColor=vec4(light,1.);
+}`);
+let seed=7326;const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+const count=innerWidth<640?CONFIG.mobileStars:CONFIG.desktopStars,data=new Float32Array(count*7);
+for(let i=0;i<count;i++){const off=i*7,z=1000-rand()*13500,spread=1500+Math.abs(z)*.9;data[off]=(rand()-.5)*spread*2;data[off+1]=(rand()-.5)*spread*1.4;data[off+2]=z;const warm=rand()<.08,brightness=.3+rand()*.8;data[off+3]=(warm?1.:.64)*brightness;data[off+4]=(warm?.75:.82)*brightness;data[off+5]=(warm?.45:1.)*brightness;data[off+6]=.4+Math.pow(rand(),3)*4.;}
+const points=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,points);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);
+const quad=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,quad);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+// 内嵌图片支持 file:// 双击，不触发跨源纹理限制。
+const background=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,background);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([0,0,0,255]));
+for(const param of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,param,gl.LINEAR);
+for(const param of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,param,gl.CLAMP_TO_EDGE);
+const image=new Image();image.onload=()=>{if(destroyed||gl.isContextLost())return;gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,background);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,image);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.activeTexture(gl.TEXTURE0);render()};image.onerror=()=>{status.textContent='背景加载失败，请重新打开文件。'};image.src=BACKGROUND;
+const texture=gl.createTexture(),target=gl.createFramebuffer();gl.bindTexture(gl.TEXTURE_2D,texture);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+const loc=(p,n)=>gl.getUniformLocation(p,n),S={},L={};for(const n of ['Progress','Time','Hover','Aspect','Dpr','Mouse'])S[n]=loc(stars,'u'+n);for(const n of ['Texture','Resolution','Box','Time','Amount','Hover','Background','Progress','Mouse'])L[n]=loc(lens,'u'+n);
+const attrs=['aPosition','aColor','aSize'].map(n=>gl.getAttribLocation(stars,n)),qa=gl.getAttribLocation(lens,'aPosition');
+resizeGPU=()=>{gl.bindTexture(gl.TEXTURE_2D,texture);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,canvas.width,canvas.height,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.bindFramebuffer(gl.FRAMEBUFFER,target);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,texture,0);if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,null)};
+render=()=>{const p=smooth(0,CONFIG.entrySeconds,entry);gl.viewport(0,0,canvas.width,canvas.height);gl.bindFramebuffer(gl.FRAMEBUFFER,target);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(stars);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.bindBuffer(gl.ARRAY_BUFFER,points);attrs.forEach((a,i)=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,i===2?1:3,gl.FLOAT,false,28,i===0?0:i===1?12:24)});gl.uniform1f(S.Progress,p);gl.uniform1f(S.Time,time);gl.uniform1f(S.Hover,hover);gl.uniform1f(S.Aspect,width/height);gl.uniform1f(S.Dpr,dpr);gl.uniform2fv(S.Mouse,mouse);gl.drawArrays(gl.POINTS,0,count);attrs.forEach(a=>gl.disableVertexAttribArray(a));
+gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.disable(gl.BLEND);gl.useProgram(lens);gl.bindBuffer(gl.ARRAY_BUFFER,quad);gl.enableVertexAttribArray(qa);gl.vertexAttribPointer(qa,2,gl.FLOAT,false,0,0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texture);gl.uniform1i(L.Texture,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,background);gl.uniform1i(L.Background,1);gl.uniform1f(L.Progress,p);gl.uniform2fv(L.Mouse,mouse);gl.activeTexture(gl.TEXTURE0);gl.uniform2f(L.Resolution,width,height);gl.uniform4fv(L.Box,box);gl.uniform1f(L.Time,time);gl.uniform1f(L.Amount,strength*smooth(1.5,3.1,entry));gl.uniform1f(L.Hover,hover);gl.drawArrays(gl.TRIANGLES,0,6);gl.disableVertexAttribArray(qa);};
+releaseGPU=()=>{gl.deleteBuffer(points);gl.deleteBuffer(quad);image.onload=null;gl.deleteTexture(background);gl.deleteTexture(texture);gl.deleteFramebuffer(target);gl.deleteProgram(stars);gl.deleteProgram(lens)};
+}
+function measure(){const h=hero.getBoundingClientRect(),p=panel.getBoundingClientRect();width=h.width;height=h.height;dpr=Math.min(devicePixelRatio||1,CONFIG.maxDpr);const w=Math.round(width*dpr),v=Math.round(height*dpr);if(canvas.width!==w||canvas.height!==v){canvas.width=w;canvas.height=v;resizeGPU()}
+box=[p.left-h.left+p.width/2,h.bottom-p.bottom+p.height/2,p.width/2,p.height/2];
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${p.width}" height="${p.height}"><defs><linearGradient id="x"><stop stop-color="#ff0000"/><stop offset="1" stop-color="#000000"/></linearGradient><linearGradient id="y" x2="0" y2="1"><stop stop-color="#000000"/><stop offset="1" stop-color="#0000ff"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs><rect width="100%" height="100%" rx="28" fill="url(#x)"/><rect width="100%" height="100%" rx="28" fill="url(#y)" style="mix-blend-mode:difference"/><rect x="18" y="18" width="${Math.max(1,p.width-36)}" height="${Math.max(1,p.height-36)}" rx="14" fill="#808080" filter="url(#s)"/></svg>`;
+document.querySelector('#displacement').setAttribute('href','data:image/svg+xml,'+encodeURIComponent(svg));render();}
+function tick(now){frame=0;if(destroyed||document.hidden)return;const dt=last?Math.min((now-last)/1000,.05):0;last=now;if(!paused&&!reduced){time+=dt;entry+=dt;const k=1-Math.exp(-dt*4);hover+=(hoverTarget-hover)*k;mouse=mouse.map((v,i)=>v+(aim[i]-v)*k);}render();if(!paused&&!reduced)frame=requestAnimationFrame(tick)}
+function start(){cancelAnimationFrame(frame);last=0;frame=requestAnimationFrame(tick)}
+function syncMotion(){document.querySelector('.streak').style.animationPlayState=paused||reduced?'paused':'running';document.querySelector('#pause').textContent=paused?'继续动画':'暂停动画';start()}
+try{if(!gl)throw Error('WebGL unavailable');initialize();if(reduced)entry=CONFIG.entrySeconds;measure();start();canvas.dataset.ready='true'}catch(e){console.error(e);canvas.style.display='none';status.textContent='当前设备未启用 WebGL，已显示静态背景。'}
+const observer=new ResizeObserver(measure);observer.observe(hero);observer.observe(panel);
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();aim=[(e.clientX-r.left)/r.width-.5,.5-(e.clientY-r.top)/r.height];});hero.addEventListener('pointerleave',()=>aim=[0,0]);panel.addEventListener('pointerenter',()=>hoverTarget=1);panel.addEventListener('pointerleave',()=>hoverTarget=0);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(frame);else start()});motion.addEventListener('change',e=>{reduced=e.matches;if(reduced){entry=CONFIG.entrySeconds;mouse=[0,0];hover=0;}syncMotion()});
+document.querySelector('#replay').onclick=()=>{entry=reduced?CONFIG.entrySeconds:0;time=0;start()};document.querySelector('#pause').onclick=()=>{paused=!paused;syncMotion()};document.querySelector('#strength').oninput=e=>{strength=Number(e.target.value);render()};document.querySelector('#glow').onchange=e=>document.querySelector('.streak').hidden=!e.target.checked;
+document.querySelector('#example').onclick=()=>{document.querySelector('#prompt').value='一个支持 3D 模型导入、面片识别和二维展开的纸模创作工作台';document.querySelector('#prompt').focus()};document.querySelector('#create').onclick=()=>{const value=document.querySelector('#prompt').value.trim();status.textContent=value?'已收到创意。本示例仅演示前端视觉效果，可在此接入你的后端 API。':'请先输入你的创意。';if(!value)document.querySelector('#prompt').focus()};
+canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimationFrame(frame);canvas.style.visibility='hidden';status.textContent='图形上下文已暂停，正在等待恢复。'});canvas.addEventListener('webglcontextrestored',()=>{try{initialize();resizeGPU();measure();canvas.style.visibility='visible';status.textContent='';start()}catch(e){status.textContent='图形恢复失败，请刷新页面。'}});
+window.addEventListener('pagehide',e=>{if(e.persisted)return;destroyed=true;cancelAnimationFrame(frame);observer.disconnect();releaseGPU()});
+</script>
+</body></html>

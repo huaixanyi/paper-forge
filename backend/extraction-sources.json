@@ -1,0 +1,48 @@
+{
+  "extracted_on": "2026-10-29",
+  "purpose": "standalone geometric protrusion segmentation; original app files retained",
+  "files": [
+    {
+      "source": "backend/app/protrusion_candidates.py",
+      "source_sha256": "4d097bbbccfc6001ab82dd8229c8225b6cdf87bfe32fbc68275db4cd53a1482c",
+      "destination": "sega/protrusion_candidates.py"
+    },
+    {
+      "source": "backend/app/protrusion_branches.py",
+      "source_sha256": "eff7a032c4b9272e7cdaf4eac120588d44fc527c83be2107e577750e8d9379c0",
+      "destination": "sega/protrusion_branches.py"
+    },
+    {
+      "source": "backend/app/protrusion_worker.py",
+      "source_sha256": "47e0324ab2d71917517e901330d42b658110c45e402411b690a2f442624459d2",
+      "destination": "sega/protrusion_worker.py"
+    },
+    {
+      "source": "cgal-worker/src/protrusion_main.cpp",
+      "source_sha256": "4a7148c4e7a28492aa855c44f6a07e2c5f7853875384d19ca9c8297fd769e53b",
+      "destination": "sega/cgal-worker/src/protrusion_main.cpp"
+    },
+    {
+      "source": "backend/tests/test_protrusion_candidates.py",
+      "source_sha256": "5293b725ffbfba2bce0f85e18bc97a0b3be076b9578d03b555fea47b9b1b13f6",
+      "destination": "tests/test_candidates.py"
+    },
+    {
+      "source": "backend/tests/test_protrusion_worker.py",
+      "source_sha256": "e6beb3cb3f5f34bf05390c4eee46874f710d1280218616493fe6ecacbebd097f",
+      "destination": "tests/test_worker.py"
+    },
+    {
+      "source": "backend/app/papercraft_panels.py",
+      "source_sha256": "160285c0d05d26c234cd53af3a455bcaebb034ac8e5875c541e481b32b003c86",
+      "destination": "sega/topology.py",
+      "extraction": "edge_map helper only"
+    },
+    {
+      "source": "backend/tests/test_protrusion_attachments.py",
+      "source_sha256": "acaab3f8d70d58ce3a6e7d3f86ce769610bf070c3aeb70dcdf5c0a57da1ab799",
+      "destination": "tests/test_attachments.py",
+      "extraction": "geometry-only tests; exclude original application-store integration test"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "fixture": {
+    "file": "original.obj",
+    "sha256": "c430e66eabc840ed13e4297bc6118fc3c37dae4281bd3c3cdd215f37a2434a4e",
+    "bytes": 63780,
+    "obj_native_units": "unspecified; use model_span_mm assumption, not a claim that OBJ units are mm",
+    "vertex_indexing": "OBJ f indices are 1-based; all JSON source face and vertex indices are 0-based unless explicitly named otherwise"
+  },
+  "parameters": {
+    "model_span_mm": 250.0,
+    "planar_tolerance_mm": 0.1,
+    "angle_tolerance_deg": 1.0,
+    "frontend_variant_index": 0,
+    "manual_seam_count": 0,
+    "automatic_anatomy_seams": false
+  },
+  "metrics": {
+    "mesh": {
+      "vertices": 1001,
+      "source_faces": 1998,
+      "working_faces": 1998,
+      "native_bbox_min": [
+        -0.1287352,
+        -0.36989671,
+        -0.5
+      ],
+      "native_bbox_max": [
+        0.12869908,
+        0.37017328,
+        0.49993631
+      ],
+      "native_dimensions_xyz": [
+        0.25743428,
+        0.74006999,
+        0.99993631
+      ],
+      "native_max_span": 0.99993631,
+      "dimensions_mm_xyz": [
+        64.362669258,
+        185.029282015,
+        250.0
+      ],
+      "working_faces_sha256": "d4a5fc7e7811de154965f4aa16be8308796c26a3ee6a07c5697ca6954b545f88",
+      "source_faces_sha256": "d4a5fc7e7811de154965f4aa16be8308796c26a3ee6a07c5697ca6954b545f88",
+      "source_face_ids_sha256": "32c5e0ed3fa14f6d7745141b6edd146a4da809257f12d1d06725d7aee144139b",
+      "nonmanifold_edge_count": 0
+    },
+    "backend_strict_planar_recognition": {
+      "patch_count": 1919,
+      "membership_sha256": "9cf8a1525c810c7c6a27941fa6aeae8bc464d70ac30aa8a56d43058a8bc66c78",
+      "patch_size_histogram": {
+        "1": 1844,
+        "2": 71,
+        "3": 4
+      },
+      "missing_source_face_ids_0_based": [],
+      "duplicate_source_face_ids_0_based": [],
+      "unexpected_source_face_ids_0_based": [],
+      "warnings": []
+    },
+    "backend_initial_unfold": {
+      "island_count": 33,
+      "part_count": 1,
+      "missing_source_face_ids_0_based": [],
+      "duplicate_source_face_ids_0_based": [],
+      "unexpected_source_face_ids_0_based": []
+    },
+    "frontend": {
+      "import": {
+        "working_face_count": 1998,
+        "patch_count": 1919,
+        "membership_sha256": "9cf8a1525c810c7c6a27941fa6aeae8bc464d70ac30aa8a56d43058a8bc66c78",
+        "missing_source_face_ids": [],
+        "duplicate_source_face_ids": [],
+        "island_count": 33,
+        "missing_working_face_ids_1_based": [],
+        "duplicate_working_face_ids_1_based": [],
+        "dimensions_mm_rounded": {
+          "x": 64,
+          "y": 185,
+          "z": 250
+        }
+      },
+      "revalidation": {
+        "working_face_count": 1998,
+        "patch_count": 1921,
+        "membership_sha256": "09c48d97991dccf89442151b7647da572fdc20e491e26ae685ea94aa7661c96a",
+        "missing_source_face_ids": [],
+        "duplicate_source_face_ids": [],
+        "input_not_mutated": true,
+        "geometry_and_metadata_unchanged": true
+      },
+      "reunfold_variant_0_no_manual_seams": {
+        "working_face_count": 1998,
+        "patch_count": 1921,
+        "membership_sha256": "09c48d97991dccf89442151b7647da572fdc20e491e26ae685ea94aa7661c96a",
+        "missing_source_face_ids": [],
+        "duplicate_source_face_ids": [],
+        "island_count": 185,
+        "missing_working_face_ids_1_based": [],
+        "duplicate_working_face_ids_1_based": [],
+        "geometry_and_metadata_unchanged": true
+      }
+    }
+  },
+  "frontend_split_diagnostics": [
+    {
+      "backend_patch_id": 1239,
+      "source_face_ids_0_based": [
+        1286,
+        1288,
+        1791
+      ],
+      "frontend_patch_ids": [
+        1239,
+        1920,
+        1921
+      ],
+      "max_angle_to_frontend_area_weighted_frame_deg": 1.085278,
+      "max_distance_to_frontend_frame_mm": 0.07073,
+      "max_projected_edge_error_mm": 0.000603,
+      "tolerance_mm": 0.1,
+      "reason": "frontend_area_weighted_frame_normal_deviation_exceeds_1_degree"
+    }
+  ],
+  "counting_rules": {
+    "structure_line_count": "Not evaluated in P0 strict-planar baseline; reference annotations are separate and require user confirmation.",
+    "manufacturing_patch_count": "No structural manufacturing patches exist yet. Current patch counts describe the strict planar algorithm, not the target approximately 200 manufacturing patches.",
+    "backend_patch_count": "Count obj_patches before frontend coordinate normalization or revalidation.",
+    "frontend_import_patch_count": "Count patch IDs after the real convertSegaResponseToModel; this is not a re-unfold.",
+    "frontend_revalidated_patch_count": "Call real prepareObjPatchFaces with no manual seams, then count patch IDs.",
+    "island_count": "Count actual unfolded connected 2D sub-islands, not patch count, paper count or rendered triangles.",
+    "frontend_reunfold": "Call real recomputeModelUnfold, variant 0, empty manual seams; no store, network request, user project or automatic anatomy seam actions.",
+    "split_diagnostics": "Computed diagnostic distances/angles explain actual production-function splits; they do not replace the actual frontend function call."
+  },
+  "observations": {
+    "python_version": "3.12.7",
+    "numpy_version": "1.26.4",
+    "node_version": "22.22.1",
+    "timings_seconds": {
+      "backend_parse_and_strict_recognition": 0.592949,
+      "backend_component_report": 0.003096,
+      "backend_initial_unfold_and_payload": 2.13067,
+      "frontend_process_including_json_and_module_load": 1.646928,
+      "total_end_to_end_diagnostic": 4.375687,
+      "typescript_module_load": 0.475615,
+      "backend_payload_conversion": 0.022817,
+      "patch_revalidation": 0.014114,
+      "frontend_reunfold": 0.570172
+    },
+    "source_code_sha256": {
+      "backend/unfolder/obj_patches.py": "03d1bd2b9e6d73b055028f19d5f2ddb8648faa9a3101480bc37272485451d3b2",
+      "backend/app/service.py": "34b3984e17510306fe45a3b2778c2c120e844338f66b98a71b3c3fb3f2f39e04",
+      "backend/unfolder/part_unfolder.py": "d0b6e98161cf1b3a3788865f6eb394a7a1fbf08a20149f4befa1514423db57fa",
+      "backend/unfolder/unfold.py": "ae59dd3dccef43d3aabd72ee7cd993d788ab62f7b2f48d1d581550271c6dd04e",
+      "src/utils/modelLoader.ts": "27e646918a0a232ca6e864f23e44904c1b0e045c9920cb455ddc04bcc20eb833",
+      "src/utils/objPatches.ts": "af80774fb1c7faf13e293a72b37a2db0897bd113a699c69af00ae7133d4c226b"
+    },
+    "benchmark_scope": "Real parser, strict recognition, backend first unfold, JSON exchange and frontend TS functions; excludes HTTP server, browser rendering and manual reference review."
+  }
+}

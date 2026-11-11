@@ -1,0 +1,6112 @@
+{
+  "source_sha256": "05169ff37271ea6f788dc7f6d9261487245b9df08005a25a013f741743db7ab1",
+  "isUnfolded": false,
+  "dimensionsMm": {
+    "x": 139,
+    "y": 250,
+    "z": 186
+  },
+  "faces": [
+    {
+      "id": 901,
+      "objSourceFaceId": 896,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 396,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        "overlap",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1508,
+        1509,
+        1519,
+        1518
+      ],
+      "vertices": [
+        [
+          -0.5748220262748125,
+          -0.29920408414880856,
+          -0.09236322622184269
+        ],
+        [
+          -0.512369801774486,
+          -0.3445795071075333,
+          -0.09236322622184269
+        ],
+        [
+          -0.5123684318676852,
+          -0.34440872539304923,
+          -0.05053266542766205
+        ],
+        [
+          -0.5748110670204071,
+          -0.2990333024343245,
+          -0.050531295520861386
+        ]
+      ],
+      "uv2D": [
+        [
+          91.37,
+          71.89
+        ],
+        [
+          84.18,
+          62.4
+        ],
+        [
+          79.05,
+          66.31
+        ],
+        [
+          86.23,
+          75.8
+        ]
+      ],
+      "texUV": [
+        [
+          0.396133,
+          0.735887
+        ],
+        [
+          0.383093,
+          0.735885
+        ],
+        [
+          0.383094,
+          0.743046
+        ],
+        [
+          0.396181,
+          0.743044
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "mountain",
+        "cut",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#27",
+        null,
+        "#11",
+        null
+      ],
+      "normal": [
+        -0.5878217817850068,
+        -0.808983352584954,
+        0.003389409905532625
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 902,
+      "objSourceFaceId": 897,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 396,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "cycle_opening",
+        null,
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1510,
+        1520,
+        1519,
+        1509
+      ],
+      "vertices": [
+        [
+          -0.4355299027822807,
+          -0.3445827035567348,
+          -0.09236322622184269
+        ],
+        [
+          -0.4355267063330791,
+          -0.34441192184225083,
+          -0.0505335786988625
+        ],
+        [
+          -0.5123684318676852,
+          -0.34440872539304923,
+          -0.05053266542766205
+        ],
+        [
+          -0.512369801774486,
+          -0.3445795071075333,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          77.01,
+          52.98
+        ],
+        [
+          71.88,
+          56.88
+        ],
+        [
+          79.05,
+          66.31
+        ],
+        [
+          84.18,
+          62.4
+        ]
+      ],
+      "texUV": [
+        [
+          0.369937,
+          0.735882
+        ],
+        [
+          0.369937,
+          0.743047
+        ],
+        [
+          0.383094,
+          0.743046
+        ],
+        [
+          0.383093,
+          0.735885
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#04",
+        null,
+        "#29"
+      ],
+      "normal": [
+        -0.00004157371781377087,
+        -0.9999916648209501,
+        0.004082714813729584
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 903,
+      "objSourceFaceId": 898,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 396,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1511,
+        1521,
+        1520,
+        1510
+      ],
+      "vertices": [
+        [
+          -0.3727342883105853,
+          -0.2992127602252128,
+          -0.09236322622184269
+        ],
+        [
+          -0.372729721954583,
+          -0.2990419785107288,
+          -0.05053494860566319
+        ],
+        [
+          -0.4355267063330791,
+          -0.34441192184225083,
+          -0.0505335786988625
+        ],
+        [
+          -0.4355299027822807,
+          -0.3445827035567348,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          69.76,
+          43.49
+        ],
+        [
+          64.62,
+          47.39
+        ],
+        [
+          71.88,
+          56.88
+        ],
+        [
+          77.01,
+          52.98
+        ]
+      ],
+      "texUV": [
+        [
+          0.356488,
+          0.735879
+        ],
+        [
+          0.356512,
+          0.743049
+        ],
+        [
+          0.369937,
+          0.743047
+        ],
+        [
+          0.369937,
+          0.735882
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "mountain",
+        "mountain",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#31",
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0.5856321912535605,
+        -0.810570379967607,
+        0.00325510164550391
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 904,
+      "objSourceFaceId": 899,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 397,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        "cycle_opening",
+        "cycle_opening",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1512,
+        1522,
+        1521,
+        1511
+      ],
+      "vertices": [
+        [
+          -0.348888320631253,
+          -0.22579854150589299,
+          -0.09236322622184269
+        ],
+        [
+          -0.34887005520724407,
+          -0.225627759791409,
+          -0.05053586187686364
+        ],
+        [
+          -0.372729721954583,
+          -0.2990419785107288,
+          -0.05053494860566319
+        ],
+        [
+          -0.3727342883105853,
+          -0.2992127602252128,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          69.5,
+          31.59
+        ],
+        [
+          63.05,
+          31.71
+        ],
+        [
+          63.31,
+          43.6
+        ],
+        [
+          69.76,
+          43.49
+        ]
+      ],
+      "texUV": [
+        [
+          0.343273,
+          0.735875
+        ],
+        [
+          0.343281,
+          0.74305
+        ],
+        [
+          0.356512,
+          0.743049
+        ],
+        [
+          0.356488,
+          0.735879
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "cut",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#32",
+        "#33",
+        "#31",
+        null
+      ],
+      "normal": [
+        0.9510594992116347,
+        -0.309006188880681,
+        0.0010020941829817452
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 905,
+      "objSourceFaceId": 900,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 398,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        "cycle_opening",
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1513,
+        1523,
+        1522,
+        1512
+      ],
+      "vertices": [
+        [
+          -0.3727342883105853,
+          -0.15238295287977247,
+          -0.09236322622184269
+        ],
+        [
+          -0.372729721954583,
+          -0.15221217116528848,
+          -0.05053631851246385
+        ],
+        [
+          -0.34887005520724407,
+          -0.225627759791409,
+          -0.05053586187686364
+        ],
+        [
+          -0.348888320631253,
+          -0.22579854150589299,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          39.86,
+          41.92
+        ],
+        [
+          42,
+          48.01
+        ],
+        [
+          53.21,
+          44.02
+        ],
+        [
+          51.07,
+          37.94
+        ]
+      ],
+      "texUV": [
+        [
+          0.330058,
+          0.735874
+        ],
+        [
+          0.330048,
+          0.743051
+        ],
+        [
+          0.343281,
+          0.74305
+        ],
+        [
+          0.343273,
+          0.735875
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "mountain",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        "#32",
+        "#30"
+      ],
+      "normal": [
+        0.9510605703454187,
+        0.309000772458069,
+        -0.0015212345525080777
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 906,
+      "objSourceFaceId": 901,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 398,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "overlap",
+        null,
+        "overlap"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1514,
+        1524,
+        1523,
+        1513
+      ],
+      "vertices": [
+        [
+          -0.4355299027822807,
+          -0.10700707328544755,
+          -0.09236322622184269
+        ],
+        [
+          -0.4355267063330791,
+          -0.10683674820656387,
+          -0.05053494860566319
+        ],
+        [
+          -0.372729721954583,
+          -0.15221217116528848,
+          -0.05053631851246385
+        ],
+        [
+          -0.3727342883105853,
+          -0.15238295287977247,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          28.6,
+          45.9
+        ],
+        [
+          30.73,
+          51.99
+        ],
+        [
+          42,
+          48.01
+        ],
+        [
+          39.86,
+          41.92
+        ]
+      ],
+      "texUV": [
+        [
+          0.316571,
+          0.735874
+        ],
+        [
+          0.316573,
+          0.743051
+        ],
+        [
+          0.330048,
+          0.743051
+        ],
+        [
+          0.330058,
+          0.735874
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#34",
+        null,
+        "#28"
+      ],
+      "normal": [
+        0.5856803474279391,
+        0.8105351599546644,
+        -0.003359332367491283
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 907,
+      "objSourceFaceId": 902,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 398,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        "cycle_opening",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1514,
+        1515,
+        1525,
+        1524
+      ],
+      "vertices": [
+        [
+          -0.4355299027822807,
+          -0.10700707328544755,
+          -0.09236322622184269
+        ],
+        [
+          -0.512369801774486,
+          -0.10700387683624614,
+          -0.09236322622184269
+        ],
+        [
+          -0.5123684318676852,
+          -0.10683309512176196,
+          -0.05053403533446274
+        ],
+        [
+          -0.4355267063330791,
+          -0.10683674820656387,
+          -0.05053494860566319
+        ]
+      ],
+      "uv2D": [
+        [
+          28.6,
+          45.9
+        ],
+        [
+          17.42,
+          49.82
+        ],
+        [
+          19.56,
+          55.91
+        ],
+        [
+          30.73,
+          51.99
+        ]
+      ],
+      "texUV": [
+        [
+          0.316571,
+          0.735874
+        ],
+        [
+          0.303424,
+          0.735877
+        ],
+        [
+          0.303424,
+          0.74305
+        ],
+        [
+          0.316573,
+          0.743051
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "mountain",
+        "cut",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#26",
+        null,
+        "#35",
+        null
+      ],
+      "normal": [
+        0.00004454503469089833,
+        0.9999916864169781,
+        -0.0040773904238110975
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 908,
+      "objSourceFaceId": 903,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 398,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        "cycle_opening",
+        "overlap",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1515,
+        1516,
+        1526,
+        1525
+      ],
+      "vertices": [
+        [
+          -0.512369801774486,
+          -0.10700387683624614,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748220262748125,
+          -0.1523742768033682,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748110670204071,
+          -0.15220349508888423,
+          -0.05053266542766205
+        ],
+        [
+          -0.5123684318676852,
+          -0.10683309512176196,
+          -0.05053403533446274
+        ]
+      ],
+      "uv2D": [
+        [
+          17.42,
+          49.82
+        ],
+        [
+          6.18,
+          53.74
+        ],
+        [
+          8.32,
+          59.82
+        ],
+        [
+          19.56,
+          55.91
+        ]
+      ],
+      "texUV": [
+        [
+          0.303424,
+          0.735877
+        ],
+        [
+          0.290411,
+          0.73588
+        ],
+        [
+          0.290378,
+          0.743048
+        ],
+        [
+          0.303424,
+          0.74305
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "cut",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#24",
+        "#21",
+        "#18",
+        null
+      ],
+      "normal": [
+        -0.5877795761833903,
+        0.8090147245934041,
+        -0.0032163974774122982
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 909,
+      "objSourceFaceId": 904,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 399,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "cycle_opening",
+        null,
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1516,
+        1517,
+        1527,
+        1526
+      ],
+      "vertices": [
+        [
+          -0.5748220262748125,
+          -0.1523742768033682,
+          -0.09236322622184269
+        ],
+        [
+          -0.5986995018105601,
+          -0.22578803888708776,
+          -0.09236322622184269
+        ],
+        [
+          -0.5986392259113305,
+          -0.2256172571726038,
+          -0.050531295520861386
+        ],
+        [
+          -0.5748110670204071,
+          -0.15220349508888423,
+          -0.05053266542766205
+        ]
+      ],
+      "uv2D": [
+        [
+          106.11,
+          30.79
+        ],
+        [
+          106.38,
+          42.69
+        ],
+        [
+          112.82,
+          42.52
+        ],
+        [
+          112.56,
+          30.62
+        ]
+      ],
+      "texUV": [
+        [
+          0.422582,
+          0.735889
+        ],
+        [
+          0.409357,
+          0.735888
+        ],
+        [
+          0.409404,
+          0.743044
+        ],
+        [
+          0.422627,
+          0.743043
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#20",
+        null,
+        "#21"
+      ],
+      "normal": [
+        -0.9510593142309853,
+        0.3090080528235852,
+        -0.00045177944214127707
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 910,
+      "objSourceFaceId": 905,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 396,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        "overlap",
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1517,
+        1508,
+        1518,
+        1527
+      ],
+      "vertices": [
+        [
+          -0.5986995018105601,
+          -0.22578803888708776,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748220262748125,
+          -0.29920408414880856,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748110670204071,
+          -0.2990333024343245,
+          -0.050531295520861386
+        ],
+        [
+          -0.5986392259113305,
+          -0.2256172571726038,
+          -0.050531295520861386
+        ]
+      ],
+      "uv2D": [
+        [
+          98.53,
+          81.39
+        ],
+        [
+          91.37,
+          71.89
+        ],
+        [
+          86.23,
+          75.8
+        ],
+        [
+          93.4,
+          85.3
+        ]
+      ],
+      "texUV": [
+        [
+          0.409357,
+          0.735888
+        ],
+        [
+          0.396133,
+          0.735887
+        ],
+        [
+          0.396181,
+          0.743044
+        ],
+        [
+          0.409404,
+          0.743044
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "mountain",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        "#25",
+        null,
+        "#13",
+        "#20"
+      ],
+      "normal": [
+        -0.9510601940898092,
+        -0.3089987330103698,
+        0.0020712836215311006
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 911,
+      "objSourceFaceId": 906,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 400,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        true
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1509,
+        1508,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.512369801774486,
+          -0.3445795071075333,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748220262748125,
+          -0.29920408414880856,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          88.35,
+          56.39
+        ],
+        [
+          99.59,
+          52.47
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.303896,
+          0.695322
+        ],
+        [
+          0.293148,
+          0.703027
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#27",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 912,
+      "objSourceFaceId": 907,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 400,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        true
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1510,
+        1509,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.4355299027822807,
+          -0.3445827035567348,
+          -0.09236322622184269
+        ],
+        [
+          -0.512369801774486,
+          -0.3445795071075333,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          77.01,
+          52.98
+        ],
+        [
+          88.35,
+          56.39
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.317059,
+          0.695407
+        ],
+        [
+          0.303896,
+          0.695322
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#29",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 913,
+      "objSourceFaceId": 908,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 400,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1511,
+        1510,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.3727342883105853,
+          -0.2992127602252128,
+          -0.09236322622184269
+        ],
+        [
+          -0.4355299027822807,
+          -0.3445827035567348,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          69.76,
+          43.49
+        ],
+        [
+          77.01,
+          52.98
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.327766,
+          0.703248
+        ],
+        [
+          0.317059,
+          0.695407
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 914,
+      "objSourceFaceId": 909,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 397,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1512,
+        1511,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.348888320631253,
+          -0.22579854150589299,
+          -0.09236322622184269
+        ],
+        [
+          -0.3727342883105853,
+          -0.2992127602252128,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          69.5,
+          31.59
+        ],
+        [
+          69.76,
+          43.49
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.33177,
+          0.715721
+        ],
+        [
+          0.327766,
+          0.703248
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 915,
+      "objSourceFaceId": 910,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 401,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        true
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1513,
+        1512,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.3727342883105853,
+          -0.15238295287977247,
+          -0.09236322622184269
+        ],
+        [
+          -0.348888320631253,
+          -0.22579854150589299,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          76.28,
+          21.81
+        ],
+        [
+          69.5,
+          31.59
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.327604,
+          0.7284
+        ],
+        [
+          0.33177,
+          0.715721
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#30",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 916,
+      "objSourceFaceId": 911,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 401,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        true
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1514,
+        1513,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.4355299027822807,
+          -0.10700707328544755,
+          -0.09236322622184269
+        ],
+        [
+          -0.3727342883105853,
+          -0.15238295287977247,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          87.57,
+          17.9
+        ],
+        [
+          76.28,
+          21.81
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.316571,
+          0.735874
+        ],
+        [
+          0.327604,
+          0.7284
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#28",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 917,
+      "objSourceFaceId": 912,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 401,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        true
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1515,
+        1514,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.512369801774486,
+          -0.10700387683624614,
+          -0.09236322622184269
+        ],
+        [
+          -0.4355299027822807,
+          -0.10700707328544755,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          98.91,
+          21.32
+        ],
+        [
+          87.57,
+          17.9
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.303424,
+          0.735877
+        ],
+        [
+          0.316571,
+          0.735874
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#26",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 918,
+      "objSourceFaceId": 913,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 401,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1516,
+        1515,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.5748220262748125,
+          -0.1523742768033682,
+          -0.09236322622184269
+        ],
+        [
+          -0.512369801774486,
+          -0.10700387683624614,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          106.11,
+          30.79
+        ],
+        [
+          98.91,
+          21.32
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.292988,
+          0.728181
+        ],
+        [
+          0.303424,
+          0.735877
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#24",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 919,
+      "objSourceFaceId": 914,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 399,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1517,
+        1516,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.5986995018105601,
+          -0.22578803888708776,
+          -0.09236322622184269
+        ],
+        [
+          -0.5748220262748125,
+          -0.1523742768033682,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          106.38,
+          42.69
+        ],
+        [
+          106.11,
+          30.79
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.288977,
+          0.715708
+        ],
+        [
+          0.292988,
+          0.728181
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 920,
+      "objSourceFaceId": 915,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 400,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        true
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1508,
+        1517,
+        1528
+      ],
+      "vertices": [
+        [
+          -0.5748220262748125,
+          -0.29920408414880856,
+          -0.09236322622184269
+        ],
+        [
+          -0.5986995018105601,
+          -0.22578803888708776,
+          -0.09236322622184269
+        ],
+        [
+          -0.47399460256720527,
+          -0.2257935185142906,
+          -0.09236322622184269
+        ]
+      ],
+      "uv2D": [
+        [
+          99.59,
+          52.47
+        ],
+        [
+          106.38,
+          42.69
+        ],
+        [
+          87.97,
+          37.15
+        ]
+      ],
+      "texUV": [
+        [
+          0.293148,
+          0.703027
+        ],
+        [
+          0.288977,
+          0.715708
+        ],
+        [
+          0.310339,
+          0.715714
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#25",
+        null,
+        null
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 921,
+      "objSourceFaceId": 916,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1518,
+        1519,
+        1529
+      ],
+      "vertices": [
+        [
+          -0.5748110670204071,
+          -0.2990333024343245,
+          -0.050531295520861386
+        ],
+        [
+          -0.5123684318676852,
+          -0.34440872539304923,
+          -0.05053266542766205
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          120.02,
+          51.99
+        ],
+        [
+          131.42,
+          55.43
+        ],
+        [
+          125.38,
+          38.14
+        ]
+      ],
+      "texUV": [
+        [
+          0.250191,
+          0.807681
+        ],
+        [
+          0.260799,
+          0.815575
+        ],
+        [
+          0.261029,
+          0.79554
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "valley",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#11",
+        null,
+        null
+      ],
+      "normal": [
+        0.00002752566183669713,
+        0.000007688480603684364,
+        0.9999999995916127
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 922,
+      "objSourceFaceId": 917,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 403,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        "overlap"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1520,
+        1521,
+        1544
+      ],
+      "vertices": [
+        [
+          -0.4355267063330791,
+          -0.34441192184225083,
+          -0.0505335786988625
+        ],
+        [
+          -0.372729721954583,
+          -0.2990419785107288,
+          -0.05053494860566319
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          71.88,
+          56.88
+        ],
+        [
+          64.62,
+          47.39
+        ],
+        [
+          53.57,
+          57.38
+        ]
+      ],
+      "texUV": [
+        [
+          0.358561,
+          0.816297
+        ],
+        [
+          0.369346,
+          0.808564
+        ],
+        [
+          0.358633,
+          0.795518
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        "#01"
+      ],
+      "normal": [
+        0.000021813820171518706,
+        1.4255206539447725e-9,
+        0.9999999997620787
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 923,
+      "objSourceFaceId": 918,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 403,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1521,
+        1522,
+        1544
+      ],
+      "vertices": [
+        [
+          -0.372729721954583,
+          -0.2990419785107288,
+          -0.05053494860566319
+        ],
+        [
+          -0.34887005520724407,
+          -0.225627759791409,
+          -0.05053586187686364
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          64.62,
+          47.39
+        ],
+        [
+          53.21,
+          44.02
+        ],
+        [
+          53.57,
+          57.38
+        ]
+      ],
+      "texUV": [
+        [
+          0.369346,
+          0.808564
+        ],
+        [
+          0.373479,
+          0.795516
+        ],
+        [
+          0.358633,
+          0.795518
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#33",
+        null,
+        null
+      ],
+      "normal": [
+        0.000026345271082417733,
+        0.0000038777476177234885,
+        0.9999999996454448
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 924,
+      "objSourceFaceId": 919,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 403,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1522,
+        1523,
+        1544
+      ],
+      "vertices": [
+        [
+          -0.34887005520724407,
+          -0.225627759791409,
+          -0.05053586187686364
+        ],
+        [
+          -0.372729721954583,
+          -0.15221217116528848,
+          -0.05053631851246385
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          53.21,
+          44.02
+        ],
+        [
+          42,
+          48.01
+        ],
+        [
+          53.57,
+          57.38
+        ]
+      ],
+      "texUV": [
+        [
+          0.373479,
+          0.795516
+        ],
+        [
+          0.369436,
+          0.783411
+        ],
+        [
+          0.358633,
+          0.795518
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0.00002634590308896781,
+        0.000014782147608701526,
+        0.9999999995436908
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 925,
+      "objSourceFaceId": 920,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 403,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1523,
+        1524,
+        1544
+      ],
+      "vertices": [
+        [
+          -0.372729721954583,
+          -0.15221217116528848,
+          -0.05053631851246385
+        ],
+        [
+          -0.4355267063330791,
+          -0.10683674820656387,
+          -0.05053494860566319
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          42,
+          48.01
+        ],
+        [
+          35.26,
+          57.87
+        ],
+        [
+          53.57,
+          57.38
+        ]
+      ],
+      "texUV": [
+        [
+          0.369436,
+          0.783411
+        ],
+        [
+          0.358706,
+          0.775599
+        ],
+        [
+          0.358633,
+          0.795518
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "valley",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#34",
+        null,
+        null
+      ],
+      "normal": [
+        0.00003014654781362534,
+        0.00001153059207059972,
+        0.9999999994791157
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 926,
+      "objSourceFaceId": 921,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        null,
+        "overlap"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1525,
+        1526,
+        1529
+      ],
+      "vertices": [
+        [
+          -0.5123684318676852,
+          -0.10683309512176196,
+          -0.05053403533446274
+        ],
+        [
+          -0.5748110670204071,
+          -0.15220349508888423,
+          -0.05053266542766205
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          119.34,
+          20.85
+        ],
+        [
+          112.56,
+          30.62
+        ],
+        [
+          125.38,
+          38.14
+        ]
+      ],
+      "texUV": [
+        [
+          0.26126,
+          0.774879
+        ],
+        [
+          0.250475,
+          0.782529
+        ],
+        [
+          0.261029,
+          0.79554
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "cut"
+      ],
+      "edgeLabels": [
+        "#18",
+        null,
+        "#19"
+      ],
+      "normal": [
+        0.000019145623508211008,
+        0.0000038439955800985,
+        0.9999999998093345
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 927,
+      "objSourceFaceId": 922,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1526,
+        1527,
+        1529
+      ],
+      "vertices": [
+        [
+          -0.5748110670204071,
+          -0.15220349508888423,
+          -0.05053266542766205
+        ],
+        [
+          -0.5986392259113305,
+          -0.2256172571726038,
+          -0.050531295520861386
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          112.56,
+          30.62
+        ],
+        [
+          112.82,
+          42.52
+        ],
+        [
+          125.38,
+          38.14
+        ]
+      ],
+      "texUV": [
+        [
+          0.250475,
+          0.782529
+        ],
+        [
+          0.246251,
+          0.795545
+        ],
+        [
+          0.261029,
+          0.79554
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        0.000026466028164156798,
+        0.000010069911346648281,
+        0.999999999599073
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 928,
+      "objSourceFaceId": 923,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1527,
+        1518,
+        1529
+      ],
+      "vertices": [
+        [
+          -0.5986392259113305,
+          -0.2256172571726038,
+          -0.050531295520861386
+        ],
+        [
+          -0.5748110670204071,
+          -0.2990333024343245,
+          -0.050531295520861386
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          112.82,
+          42.52
+        ],
+        [
+          120.02,
+          51.99
+        ],
+        [
+          125.38,
+          38.14
+        ]
+      ],
+      "texUV": [
+        [
+          0.246251,
+          0.795545
+        ],
+        [
+          0.250191,
+          0.807681
+        ],
+        [
+          0.261029,
+          0.79554
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#13",
+        null,
+        null
+      ],
+      "normal": [
+        0.000026465934157008585,
+        0.000008589872718446923,
+        0.9999999996128842
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 929,
+      "objSourceFaceId": 924,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 404,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "cycle_opening",
+        "cycle_opening",
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1530,
+        1531,
+        1537,
+        1536
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.5123688885032855,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.4355294461466805,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.4355294461466805,
+          -0.14533797883950633,
+          0.15980602119702458
+        ]
+      ],
+      "uv2D": [
+        [
+          151.91,
+          15.76
+        ],
+        [
+          159.65,
+          21.08
+        ],
+        [
+          166.36,
+          11.32
+        ],
+        [
+          158.63,
+          6
+        ]
+      ],
+      "texUV": [
+        [
+          0.303423,
+          0.779934
+        ],
+        [
+          0.303423,
+          0.790366
+        ],
+        [
+          0.316593,
+          0.790459
+        ],
+        [
+          0.316588,
+          0.780025
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#22",
+        "#12",
+        "#16"
+      ],
+      "normal": [
+        0,
+        0.5910834417982622,
+        0.8066104170117817
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 930,
+      "objSourceFaceId": 925,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 405,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "cycle_opening",
+        "cycle_opening",
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1531,
+        1532,
+        1538,
+        1537
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.5123688885032855,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.4355294461466805,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.4355294461466805,
+          -0.19446374998287635,
+          0.19580534537633626
+        ]
+      ],
+      "uv2D": [
+        [
+          159.65,
+          21.08
+        ],
+        [
+          162.78,
+          29.93
+        ],
+        [
+          173.95,
+          25.98
+        ],
+        [
+          170.82,
+          17.13
+        ]
+      ],
+      "texUV": [
+        [
+          0.303423,
+          0.790366
+        ],
+        [
+          0.303423,
+          0.800799
+        ],
+        [
+          0.316598,
+          0.800892
+        ],
+        [
+          0.316593,
+          0.790459
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#10",
+        "#08",
+        "#22"
+      ],
+      "normal": [
+        0,
+        0.00407869147189649,
+        0.9999916821033449
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 931,
+      "objSourceFaceId": 926,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 406,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        "cycle_opening",
+        null,
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1532,
+        1533,
+        1539,
+        1538
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.5123688885032855,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.4355294461466805,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.4355294461466805,
+          -0.255367523162841,
+          0.19605375514285847
+        ]
+      ],
+      "uv2D": [
+        [
+          179.86,
+          44.58
+        ],
+        [
+          171.02,
+          41.42
+        ],
+        [
+          167.03,
+          52.58
+        ],
+        [
+          175.87,
+          55.74
+        ]
+      ],
+      "texUV": [
+        [
+          0.3831,
+          0.790288
+        ],
+        [
+          0.383099,
+          0.779855
+        ],
+        [
+          0.369936,
+          0.779947
+        ],
+        [
+          0.369936,
+          0.79038
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        "#09",
+        "#07",
+        null,
+        "#10"
+      ],
+      "normal": [
+        0,
+        -0.5844783274190621,
+        0.811409320119886
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 932,
+      "objSourceFaceId": 927,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        "cycle_opening",
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1533,
+        1534,
+        1540,
+        1539
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.5123688885032855,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.4355294461466805,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.4355294461466805,
+          -0.3047855410903546,
+          0.16045672692734472
+        ]
+      ],
+      "uv2D": [
+        [
+          161.04,
+          40.4
+        ],
+        [
+          152.66,
+          44.65
+        ],
+        [
+          158.02,
+          55.21
+        ],
+        [
+          166.39,
+          50.97
+        ]
+      ],
+      "texUV": [
+        [
+          0.383099,
+          0.779855
+        ],
+        [
+          0.383098,
+          0.769423
+        ],
+        [
+          0.369936,
+          0.769513
+        ],
+        [
+          0.369936,
+          0.779947
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "mountain",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        "#06",
+        null,
+        "#03",
+        "#07"
+      ],
+      "normal": [
+        0,
+        -0.9497871006254002,
+        0.31289688954285855
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 933,
+      "objSourceFaceId": 928,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 407,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        "cycle_opening",
+        null,
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1535,
+        1530,
+        1536,
+        1541
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.5123688885032855,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.4355294461466805,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.4355294461466805,
+          -0.12675427981716328,
+          0.1018064504344888
+        ]
+      ],
+      "uv2D": [
+        [
+          184.52,
+          87.55
+        ],
+        [
+          190.26,
+          80.12
+        ],
+        [
+          180.89,
+          72.88
+        ],
+        [
+          175.15,
+          80.31
+        ]
+      ],
+      "texUV": [
+        [
+          0.303423,
+          0.769502
+        ],
+        [
+          0.303423,
+          0.779934
+        ],
+        [
+          0.316588,
+          0.780025
+        ],
+        [
+          0.316584,
+          0.76959
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        "#15",
+        "#16",
+        null,
+        "#17"
+      ],
+      "normal": [
+        0,
+        0.9523104741008261,
+        0.3051307275871437
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 934,
+      "objSourceFaceId": 929,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 404,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1531,
+        1530,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.5123688885032855,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          159.65,
+          21.08
+        ],
+        [
+          151.91,
+          15.76
+        ],
+        [
+          147.59,
+          30.33
+        ]
+      ],
+      "texUV": [
+        [
+          0.303423,
+          0.790366
+        ],
+        [
+          0.297216,
+          0.781882
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 935,
+      "objSourceFaceId": 930,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 405,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1532,
+        1531,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.5123688885032855,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          162.78,
+          29.93
+        ],
+        [
+          159.65,
+          21.08
+        ],
+        [
+          147.59,
+          30.33
+        ]
+      ],
+      "texUV": [
+        [
+          0.303423,
+          0.800799
+        ],
+        [
+          0.303423,
+          0.790366
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 936,
+      "objSourceFaceId": 931,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 405,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1533,
+        1532,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.5123688885032855,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          160.11,
+          38.93
+        ],
+        [
+          162.78,
+          29.93
+        ],
+        [
+          147.59,
+          30.33
+        ]
+      ],
+      "texUV": [
+        [
+          0.297018,
+          0.809196
+        ],
+        [
+          0.303423,
+          0.800799
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#09",
+        null,
+        null
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 937,
+      "objSourceFaceId": 932,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 408,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1534,
+        1533,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.5123688885032855,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          152.66,
+          44.65
+        ],
+        [
+          160.11,
+          38.93
+        ],
+        [
+          147.59,
+          30.33
+        ]
+      ],
+      "texUV": [
+        [
+          0.287073,
+          0.812348
+        ],
+        [
+          0.297018,
+          0.809196
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#06",
+        null,
+        null
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 938,
+      "objSourceFaceId": 933,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 404,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        "overlap",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1530,
+        1535,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.5123688885032855,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          151.91,
+          15.76
+        ],
+        [
+          142.53,
+          16
+        ],
+        [
+          147.59,
+          30.33
+        ]
+      ],
+      "texUV": [
+        [
+          0.297216,
+          0.781882
+        ],
+        [
+          0.287316,
+          0.778586
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#15",
+        "#23",
+        null
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 939,
+      "objSourceFaceId": 934,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 407,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1536,
+        1537,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.4355294461466805,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          180.89,
+          72.88
+        ],
+        [
+          181.17,
+          63.49
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.322649,
+          0.782066
+        ],
+        [
+          0.316593,
+          0.790459
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#12",
+        null,
+        null
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 940,
+      "objSourceFaceId": 935,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 406,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1537,
+        1538,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.19446374998287635,
+          0.19580534537633626
+        ],
+        [
+          -0.4355294461466805,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          181.17,
+          63.49
+        ],
+        [
+          175.87,
+          55.74
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.316593,
+          0.790459
+        ],
+        [
+          0.316598,
+          0.800892
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#08",
+        null,
+        null
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 941,
+      "objSourceFaceId": 936,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 406,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1538,
+        1539,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.255367523162841,
+          0.19605375514285847
+        ],
+        [
+          -0.4355294461466805,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          175.87,
+          55.74
+        ],
+        [
+          167.03,
+          52.58
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.316598,
+          0.800892
+        ],
+        [
+          0.322441,
+          0.80938
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        null
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 942,
+      "objSourceFaceId": 937,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 409,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        true,
+        false
+      ],
+      "unfoldCutReasons": [
+        "cycle_opening",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1539,
+        1540,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.3047855410903546,
+          0.16045672692734472
+        ],
+        [
+          -0.4355294461466805,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          167.03,
+          52.58
+        ],
+        [
+          158.02,
+          55.21
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.322441,
+          0.80938
+        ],
+        [
+          0.332339,
+          0.81268
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "flat",
+        "flat"
+      ],
+      "edgeLabels": [
+        "#03",
+        null,
+        null
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 943,
+      "objSourceFaceId": 938,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 407,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        "overlap"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1541,
+        1536,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.4355294461466805,
+          -0.14533797883950633,
+          0.15980602119702458
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          175.15,
+          80.31
+        ],
+        [
+          180.89,
+          72.88
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.332596,
+          0.778917
+        ],
+        [
+          0.322649,
+          0.782066
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "flat",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        "#14"
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 944,
+      "objSourceFaceId": 939,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        null,
+        "cycle_opening",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1540,
+        1534,
+        1519,
+        1520
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.5123688885032855,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.5123684318676852,
+          -0.34440872539304923,
+          -0.05053266542766205
+        ],
+        [
+          -0.4355267063330791,
+          -0.34441192184225083,
+          -0.0505335786988625
+        ]
+      ],
+      "uv2D": [
+        [
+          158.02,
+          55.21
+        ],
+        [
+          152.66,
+          44.65
+        ],
+        [
+          131.42,
+          55.43
+        ],
+        [
+          136.78,
+          65.99
+        ]
+      ],
+      "texUV": [
+        [
+          0.369936,
+          0.769513
+        ],
+        [
+          0.383098,
+          0.769423
+        ],
+        [
+          0.383094,
+          0.743046
+        ],
+        [
+          0.369937,
+          0.743047
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "mountain",
+        "cut",
+        "mountain"
+      ],
+      "edgeLabels": [
+        null,
+        null,
+        "#04",
+        null
+      ],
+      "normal": [
+        -0.000019823112979836664,
+        -0.9911012520607394,
+        0.133110133989412
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 945,
+      "objSourceFaceId": 940,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 410,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "cycle_opening",
+        null,
+        "cycle_opening"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1541,
+        1524,
+        1525,
+        1535
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.4355267063330791,
+          -0.10683674820656387,
+          -0.05053494860566319
+        ],
+        [
+          -0.5123684318676852,
+          -0.10683309512176196,
+          -0.05053403533446274
+        ],
+        [
+          -0.5123688885032855,
+          -0.12675427981716328,
+          0.1018064504344888
+        ]
+      ],
+      "uv2D": [
+        [
+          38.97,
+          81.27
+        ],
+        [
+          35.26,
+          57.87
+        ],
+        [
+          23.56,
+          59.73
+        ],
+        [
+          27.27,
+          83.12
+        ]
+      ],
+      "texUV": [
+        [
+          0.316584,
+          0.76959
+        ],
+        [
+          0.316573,
+          0.743051
+        ],
+        [
+          0.303424,
+          0.74305
+        ],
+        [
+          0.303423,
+          0.769502
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "mountain",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#35",
+        null,
+        "#17"
+      ],
+      "normal": [
+        0.00002434038226045038,
+        0.9915596243203473,
+        0.12965149758193106
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 946,
+      "objSourceFaceId": 941,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 402,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1534,
+        1542,
+        1529,
+        1519
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ],
+        [
+          -0.5123684318676852,
+          -0.34440872539304923,
+          -0.05053266542766205
+        ]
+      ],
+      "uv2D": [
+        [
+          152.66,
+          44.65
+        ],
+        [
+          147.59,
+          30.33
+        ],
+        [
+          125.38,
+          38.14
+        ],
+        [
+          131.42,
+          55.43
+        ]
+      ],
+      "texUV": [
+        [
+          0.287073,
+          0.812348
+        ],
+        [
+          0.287195,
+          0.795532
+        ],
+        [
+          0.261029,
+          0.79554
+        ],
+        [
+          0.260799,
+          0.815575
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "flat",
+        "cut",
+        "valley",
+        "mountain"
+      ],
+      "edgeLabels": [
+        null,
+        "#05",
+        null,
+        null
+      ],
+      "normal": [
+        -0.9999999999968774,
+        -0.0000021036142520951892,
+        -0.0000013491608019087964
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 947,
+      "objSourceFaceId": 942,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 410,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        null,
+        "overlap",
+        "overlap",
+        "overlap"
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1535,
+        1525,
+        1529,
+        1542
+      ],
+      "vertices": [
+        [
+          -0.5123688885032855,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.5123684318676852,
+          -0.10683309512176196,
+          -0.05053403533446274
+        ],
+        [
+          -0.5123688885032855,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ],
+        [
+          -0.5123688885032855,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          27.27,
+          83.12
+        ],
+        [
+          23.56,
+          59.73
+        ],
+        [
+          6,
+          64.91
+        ],
+        [
+          12.72,
+          87.48
+        ]
+      ],
+      "texUV": [
+        [
+          0.287316,
+          0.778586
+        ],
+        [
+          0.26126,
+          0.774879
+        ],
+        [
+          0.261029,
+          0.79554
+        ],
+        [
+          0.287195,
+          0.795532
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "cut",
+        "cut"
+      ],
+      "edgeLabels": [
+        null,
+        "#19",
+        "#05",
+        "#23"
+      ],
+      "normal": [
+        -0.9999999999968707,
+        0.0000020985591816976864,
+        -0.0000013619618517966108
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 948,
+      "objSourceFaceId": 943,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 409,
+      "patchKind": "planar",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "unfoldCutReasons": [
+        null,
+        "overlap",
+        "overlap",
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1540,
+        1520,
+        1544,
+        1543
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.32384231459453056,
+          0.10261058572648439
+        ],
+        [
+          -0.4355267063330791,
+          -0.34441192184225083,
+          -0.0505335786988625
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ]
+      ],
+      "uv2D": [
+        [
+          158.02,
+          55.21
+        ],
+        [
+          136.78,
+          65.99
+        ],
+        [
+          147.16,
+          81.07
+        ],
+        [
+          166.59,
+          67.76
+        ]
+      ],
+      "texUV": [
+        [
+          0.332339,
+          0.81268
+        ],
+        [
+          0.358561,
+          0.816297
+        ],
+        [
+          0.358633,
+          0.795518
+        ],
+        [
+          0.332467,
+          0.795522
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "mountain",
+        "cut",
+        "cut",
+        "flat"
+      ],
+      "edgeLabels": [
+        null,
+        "#01",
+        "#02",
+        null
+      ],
+      "normal": [
+        0.9999999993137195,
+        0.00003570010316723305,
+        -0.000009902711894928523
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    },
+    {
+      "id": 949,
+      "objSourceFaceId": 944,
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_right_upperarm2_GEO",
+        "object_id": 46,
+        "groups": [
+          "Robot_Rigged_Model_right_upperarm2_GEO"
+        ],
+        "smoothing_group": null
+      },
+      "patchId": 403,
+      "patchKind": "curved",
+      "patchToleranceMm": 0.1,
+      "foldLineHidden": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "unfoldCutReasons": [
+        "overlap",
+        "overlap",
+        null,
+        null
+      ],
+      "partId": "part_005",
+      "islandId": 6,
+      "vertexIndices": [
+        1541,
+        1543,
+        1544,
+        1524
+      ],
+      "vertices": [
+        [
+          -0.4355294461466805,
+          -0.12675427981716328,
+          0.1018064504344888
+        ],
+        [
+          -0.4355294461466805,
+          -0.22529806888804677,
+          0.10220874639828668
+        ],
+        [
+          -0.435534469138283,
+          -0.22562273679980646,
+          -0.0505335786988625
+        ],
+        [
+          -0.4355267063330791,
+          -0.10683674820656387,
+          -0.05053494860566319
+        ]
+      ],
+      "uv2D": [
+        [
+          38.97,
+          81.27
+        ],
+        [
+          54.16,
+          80.92
+        ],
+        [
+          53.57,
+          57.38
+        ],
+        [
+          35.26,
+          57.87
+        ]
+      ],
+      "texUV": [
+        [
+          0.332596,
+          0.778917
+        ],
+        [
+          0.332467,
+          0.795522
+        ],
+        [
+          0.358633,
+          0.795518
+        ],
+        [
+          0.358706,
+          0.775599
+        ]
+      ],
+      "materialName": "robot_body",
+      "edgeTypes": [
+        "cut",
+        "cut",
+        "valley",
+        "mountain"
+      ],
+      "edgeLabels": [
+        "#14",
+        "#02",
+        null,
+        null
+      ],
+      "normal": [
+        0.999999999313614,
+        -0.000035737176353945384,
+        -0.000009778861960645638
+      ],
+      "color": "#A855F7",
+      "isSeam": false
+    }
+  ],
+  "parts": [
+    {
+      "id": "part_005",
+      "name": "独立组件 #5 (Part 005)",
+      "codeName": "Part 005",
+      "color": "#A855F7",
+      "faceCount": 49,
+      "visible": true,
+      "isMainBody": false,
+      "boundaryEdges": []
+    }
+  ],
+  "islands": [
+    {
+      "id": 6,
+      "partId": "part_005",
+      "name": "独立组件 #5 (Part 005)",
+      "faceIds": [
+        918,
+        917,
+        915,
+        916,
+        904,
+        914,
+        911,
+        920,
+        912,
+        913,
+        909,
+        919,
+        949,
+        925,
+        924,
+        922,
+        923,
+        947,
+        945,
+        901,
+        910,
+        902,
+        903,
+        908,
+        907,
+        906,
+        905,
+        944,
+        946,
+        921,
+        928,
+        927,
+        926,
+        932,
+        937,
+        936,
+        935,
+        930,
+        938,
+        934,
+        929,
+        941,
+        940,
+        931,
+        948,
+        942,
+        943,
+        939,
+        933
+      ],
+      "color": "#A855F7",
+      "pageIndex": 4,
+      "position": {
+        "x": 60,
+        "y": 592
+      },
+      "rotation": 0,
+      "scale": 1,
+      "bounds": {
+        "width": 202,
+        "height": 98
+      },
+      "flaps": [
+        {
+          "edgeId": "part_5_isl_0_cut_1",
+          "points": [
+            [
+              53.57,
+              57.38
+            ],
+            [
+              63.23,
+              60.65
+            ],
+            [
+              65.06,
+              60.6
+            ],
+            [
+              71.88,
+              56.88
+            ]
+          ],
+          "label": "#01",
+          "pairId": 1,
+          "faceId": 921,
+          "edgeIdx": 2,
+          "targetFaceId": 947,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_2",
+          "points": [
+            [
+              54.16,
+              80.92
+            ],
+            [
+              61.61,
+              73.07
+            ],
+            [
+              61.41,
+              64.85
+            ],
+            [
+              53.57,
+              57.38
+            ]
+          ],
+          "label": "#02",
+          "pairId": 2,
+          "faceId": 948,
+          "edgeIdx": 1,
+          "targetFaceId": 947,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_3",
+          "points": [
+            [
+              158.02,
+              55.21
+            ],
+            [
+              165.08,
+              52.86
+            ],
+            [
+              165.91,
+              52.44
+            ],
+            [
+              166.39,
+              50.97
+            ]
+          ],
+          "label": "#03",
+          "pairId": 3,
+          "faceId": 931,
+          "edgeIdx": 2,
+          "targetFaceId": 941,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_4",
+          "points": [
+            [
+              71.88,
+              56.88
+            ],
+            [
+              70.86,
+              64.35
+            ],
+            [
+              71.58,
+              65.29
+            ],
+            [
+              79.05,
+              66.31
+            ]
+          ],
+          "label": "#04",
+          "pairId": 4,
+          "faceId": 901,
+          "edgeIdx": 1,
+          "targetFaceId": 943,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_5",
+          "points": [
+            [
+              147.59,
+              30.33
+            ],
+            [
+              137.84,
+              25.65
+            ],
+            [
+              130.06,
+              28.39
+            ],
+            [
+              125.38,
+              38.14
+            ]
+          ],
+          "label": "#05",
+          "pairId": 5,
+          "faceId": 945,
+          "edgeIdx": 1,
+          "targetFaceId": 946,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_6",
+          "points": [
+            [
+              161.04,
+              40.4
+            ],
+            [
+              159.56,
+              39.92
+            ],
+            [
+              158.73,
+              40.34
+            ],
+            [
+              152.66,
+              44.65
+            ]
+          ],
+          "label": "#06",
+          "pairId": 6,
+          "faceId": 931,
+          "edgeIdx": 0,
+          "targetFaceId": 936,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_7",
+          "points": [
+            [
+              166.39,
+              50.97
+            ],
+            [
+              168.74,
+              43.8
+            ],
+            [
+              168.2,
+              42.74
+            ],
+            [
+              161.04,
+              40.4
+            ]
+          ],
+          "label": "#07",
+          "pairId": 7,
+          "faceId": 931,
+          "edgeIdx": 3,
+          "targetFaceId": 930,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_8",
+          "points": [
+            [
+              173.95,
+              25.98
+            ],
+            [
+              176.52,
+              20.59
+            ],
+            [
+              176.21,
+              19.7
+            ],
+            [
+              170.82,
+              17.13
+            ]
+          ],
+          "label": "#08",
+          "pairId": 8,
+          "faceId": 929,
+          "edgeIdx": 2,
+          "targetFaceId": 939,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_9",
+          "points": [
+            [
+              160.11,
+              38.93
+            ],
+            [
+              164.26,
+              35.76
+            ],
+            [
+              164.52,
+              34.86
+            ],
+            [
+              162.78,
+              29.93
+            ]
+          ],
+          "label": "#09",
+          "pairId": 9,
+          "faceId": 935,
+          "edgeIdx": 0,
+          "targetFaceId": 930,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_10",
+          "points": [
+            [
+              162.78,
+              29.93
+            ],
+            [
+              169.59,
+              33.18
+            ],
+            [
+              170.7,
+              32.79
+            ],
+            [
+              173.95,
+              25.98
+            ]
+          ],
+          "label": "#10",
+          "pairId": 10,
+          "faceId": 929,
+          "edgeIdx": 1,
+          "targetFaceId": 930,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_11",
+          "points": [
+            [
+              79.05,
+              66.31
+            ],
+            [
+              78.01,
+              73.8
+            ],
+            [
+              78.73,
+              74.75
+            ],
+            [
+              86.23,
+              75.8
+            ]
+          ],
+          "label": "#11",
+          "pairId": 11,
+          "faceId": 900,
+          "edgeIdx": 2,
+          "targetFaceId": 920,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_12",
+          "points": [
+            [
+              180.89,
+              72.88
+            ],
+            [
+              184.08,
+              68.75
+            ],
+            [
+              184.11,
+              67.81
+            ],
+            [
+              181.17,
+              63.49
+            ]
+          ],
+          "label": "#12",
+          "pairId": 12,
+          "faceId": 938,
+          "edgeIdx": 0,
+          "targetFaceId": 928,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_13",
+          "points": [
+            [
+              86.23,
+              75.8
+            ],
+            [
+              85.18,
+              83.28
+            ],
+            [
+              85.9,
+              84.23
+            ],
+            [
+              93.4,
+              85.3
+            ]
+          ],
+          "label": "#13",
+          "pairId": 13,
+          "faceId": 909,
+          "edgeIdx": 2,
+          "targetFaceId": 927,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_14",
+          "points": [
+            [
+              38.97,
+              81.27
+            ],
+            [
+              45.51,
+              87.51
+            ],
+            [
+              54.16,
+              80.92
+            ]
+          ],
+          "label": "#14",
+          "pairId": 14,
+          "faceId": 948,
+          "edgeIdx": 0,
+          "targetFaceId": 942,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_15",
+          "points": [
+            [
+              184.52,
+              87.55
+            ],
+            [
+              190.45,
+              86.79
+            ],
+            [
+              191.02,
+              86.05
+            ],
+            [
+              190.26,
+              80.12
+            ]
+          ],
+          "label": "#15",
+          "pairId": 15,
+          "faceId": 932,
+          "edgeIdx": 0,
+          "targetFaceId": 937,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_16",
+          "points": [
+            [
+              190.26,
+              80.12
+            ],
+            [
+              189.3,
+              72.64
+            ],
+            [
+              188.37,
+              71.92
+            ],
+            [
+              180.89,
+              72.88
+            ]
+          ],
+          "label": "#16",
+          "pairId": 16,
+          "faceId": 932,
+          "edgeIdx": 1,
+          "targetFaceId": 928,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_17",
+          "points": [
+            [
+              27.27,
+              83.12
+            ],
+            [
+              33.37,
+              87.55
+            ],
+            [
+              34.54,
+              87.37
+            ],
+            [
+              38.97,
+              81.27
+            ]
+          ],
+          "label": "#17",
+          "pairId": 17,
+          "faceId": 944,
+          "edgeIdx": 3,
+          "targetFaceId": 932,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_18",
+          "points": [
+            [
+              119.34,
+              20.85
+            ],
+            [
+              112.51,
+              24.52
+            ],
+            [
+              111.83,
+              25.49
+            ],
+            [
+              112.56,
+              30.62
+            ]
+          ],
+          "label": "#18",
+          "pairId": 18,
+          "faceId": 925,
+          "edgeIdx": 0,
+          "targetFaceId": 907,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_19",
+          "points": [
+            [
+              125.38,
+              38.14
+            ],
+            [
+              125.55,
+              27.94
+            ],
+            [
+              124.94,
+              26.21
+            ],
+            [
+              119.34,
+              20.85
+            ]
+          ],
+          "label": "#19",
+          "pairId": 19,
+          "faceId": 925,
+          "edgeIdx": 2,
+          "targetFaceId": 946,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_20",
+          "points": [
+            [
+              93.4,
+              85.3
+            ],
+            [
+              97.47,
+              85.84
+            ],
+            [
+              97.98,
+              85.45
+            ],
+            [
+              98.53,
+              81.39
+            ]
+          ],
+          "label": "#20",
+          "pairId": 20,
+          "faceId": 909,
+          "edgeIdx": 3,
+          "targetFaceId": 908,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_21",
+          "points": [
+            [
+              112.56,
+              30.62
+            ],
+            [
+              109.58,
+              27.8
+            ],
+            [
+              108.93,
+              27.82
+            ],
+            [
+              106.11,
+              30.79
+            ]
+          ],
+          "label": "#21",
+          "pairId": 21,
+          "faceId": 908,
+          "edgeIdx": 3,
+          "targetFaceId": 907,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_22",
+          "points": [
+            [
+              159.65,
+              21.08
+            ],
+            [
+              166.67,
+              17.56
+            ],
+            [
+              167.34,
+              16.58
+            ],
+            [
+              166.36,
+              11.32
+            ]
+          ],
+          "label": "#22",
+          "pairId": 22,
+          "faceId": 928,
+          "edgeIdx": 1,
+          "targetFaceId": 929,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_23",
+          "points": [
+            [
+              142.53,
+              16
+            ],
+            [
+              141.04,
+              21.01
+            ],
+            [
+              141.55,
+              22.44
+            ],
+            [
+              147.59,
+              30.33
+            ]
+          ],
+          "label": "#23",
+          "pairId": 23,
+          "faceId": 937,
+          "edgeIdx": 1,
+          "targetFaceId": 946,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_24",
+          "points": [
+            [
+              106.11,
+              30.79
+            ],
+            [
+              105.97,
+              24.18
+            ],
+            [
+              105.25,
+              23.23
+            ],
+            [
+              98.91,
+              21.32
+            ]
+          ],
+          "label": "#24",
+          "pairId": 24,
+          "faceId": 917,
+          "edgeIdx": 0,
+          "targetFaceId": 907,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_25",
+          "points": [
+            [
+              98.53,
+              81.39
+            ],
+            [
+              99.58,
+              73.91
+            ],
+            [
+              98.86,
+              72.96
+            ],
+            [
+              91.37,
+              71.89
+            ]
+          ],
+          "label": "#25",
+          "pairId": 25,
+          "faceId": 909,
+          "edgeIdx": 0,
+          "targetFaceId": 919,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_26",
+          "points": [
+            [
+              98.91,
+              21.32
+            ],
+            [
+              94.92,
+              16.07
+            ],
+            [
+              93.79,
+              15.73
+            ],
+            [
+              87.57,
+              17.9
+            ]
+          ],
+          "label": "#26",
+          "pairId": 26,
+          "faceId": 916,
+          "edgeIdx": 0,
+          "targetFaceId": 906,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_27",
+          "points": [
+            [
+              91.37,
+              71.89
+            ],
+            [
+              92.4,
+              64.4
+            ],
+            [
+              91.68,
+              63.45
+            ],
+            [
+              84.18,
+              62.4
+            ]
+          ],
+          "label": "#27",
+          "pairId": 27,
+          "faceId": 900,
+          "edgeIdx": 0,
+          "targetFaceId": 910,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_28",
+          "points": [
+            [
+              87.57,
+              17.9
+            ],
+            [
+              81.22,
+              15.97
+            ],
+            [
+              80.1,
+              16.36
+            ],
+            [
+              76.28,
+              21.81
+            ]
+          ],
+          "label": "#28",
+          "pairId": 28,
+          "faceId": 915,
+          "edgeIdx": 0,
+          "targetFaceId": 905,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_29",
+          "points": [
+            [
+              84.18,
+              62.4
+            ],
+            [
+              84.9,
+              57.11
+            ],
+            [
+              84.18,
+              56.16
+            ],
+            [
+              77.01,
+              52.98
+            ]
+          ],
+          "label": "#29",
+          "pairId": 29,
+          "faceId": 901,
+          "edgeIdx": 3,
+          "targetFaceId": 911,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_30",
+          "points": [
+            [
+              76.28,
+              21.81
+            ],
+            [
+              70.03,
+              23.99
+            ],
+            [
+              69.35,
+              24.97
+            ],
+            [
+              69.5,
+              31.59
+            ],
+            [
+              69.5,
+              31.59
+            ]
+          ],
+          "label": "#30",
+          "pairId": 30,
+          "faceId": 914,
+          "edgeIdx": 0,
+          "targetFaceId": 904,
+          "targetEdgeIdx": 3,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_31",
+          "points": [
+            [
+              63.31,
+              43.6
+            ],
+            [
+              65.41,
+              45.64
+            ],
+            [
+              66.06,
+              45.62
+            ],
+            [
+              69.76,
+              43.49
+            ]
+          ],
+          "label": "#31",
+          "pairId": 31,
+          "faceId": 903,
+          "edgeIdx": 2,
+          "targetFaceId": 902,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_32",
+          "points": [
+            [
+              69.5,
+              31.59
+            ],
+            [
+              66.55,
+              28.75
+            ],
+            [
+              65.91,
+              28.76
+            ],
+            [
+              63.05,
+              31.71
+            ],
+            [
+              63.05,
+              31.71
+            ]
+          ],
+          "label": "#32",
+          "pairId": 32,
+          "faceId": 903,
+          "edgeIdx": 0,
+          "targetFaceId": 904,
+          "targetEdgeIdx": 2,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_33",
+          "points": [
+            [
+              63.05,
+              31.71
+            ],
+            [
+              57.82,
+              37.19
+            ],
+            [
+              57.85,
+              38.38
+            ],
+            [
+              63.31,
+              43.6
+            ]
+          ],
+          "label": "#33",
+          "pairId": 33,
+          "faceId": 903,
+          "edgeIdx": 1,
+          "targetFaceId": 922,
+          "targetEdgeIdx": 0,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_34",
+          "points": [
+            [
+              42,
+              48.01
+            ],
+            [
+              36.73,
+              50.66
+            ],
+            [
+              36.05,
+              51.64
+            ],
+            [
+              35.26,
+              57.87
+            ]
+          ],
+          "label": "#34",
+          "pairId": 34,
+          "faceId": 924,
+          "edgeIdx": 0,
+          "targetFaceId": 905,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        },
+        {
+          "edgeId": "part_5_isl_0_cut_35",
+          "points": [
+            [
+              19.56,
+              55.91
+            ],
+            [
+              26.35,
+              59.17
+            ],
+            [
+              27.47,
+              58.78
+            ],
+            [
+              30.73,
+              51.99
+            ]
+          ],
+          "label": "#35",
+          "pairId": 35,
+          "faceId": 906,
+          "edgeIdx": 2,
+          "targetFaceId": 944,
+          "targetEdgeIdx": 1,
+          "targetIslandId": 5
+        }
+      ]
+    }
+  ]
+}

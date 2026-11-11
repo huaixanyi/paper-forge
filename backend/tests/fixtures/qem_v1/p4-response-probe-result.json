@@ -1,0 +1,94 @@
+{
+  "isolation_preflight": {
+    "cwd": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app",
+    "storage": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app\\storage\\projects",
+    "backend": "http://127.0.0.1:8004"
+  },
+  "unconsumed_body": {
+    "stages": [
+      {
+        "index": 1,
+        "status": 200,
+        "elapsed_ms": 145
+      },
+      {
+        "index": 2,
+        "status": 200,
+        "elapsed_ms": 161
+      },
+      {
+        "index": 3,
+        "status": 200,
+        "elapsed_ms": 176
+      },
+      {
+        "index": 4,
+        "status": 200,
+        "elapsed_ms": 192
+      },
+      {
+        "index": 5,
+        "status": 200,
+        "elapsed_ms": 208
+      },
+      {
+        "index": 6,
+        "status": 200,
+        "elapsed_ms": 222
+      }
+    ],
+    "error": {
+      "name": "AbortError",
+      "message": "signal is aborted without reason"
+    },
+    "completed": false,
+    "elapsed_ms": 15009
+  },
+  "cancel_body": {
+    "stages": [
+      {
+        "index": 1,
+        "status": 200,
+        "elapsed_ms": 14
+      },
+      {
+        "index": 2,
+        "status": 200,
+        "elapsed_ms": 30
+      },
+      {
+        "index": 3,
+        "status": 200,
+        "elapsed_ms": 43
+      },
+      {
+        "index": 4,
+        "status": 200,
+        "elapsed_ms": 57
+      },
+      {
+        "index": 5,
+        "status": 200,
+        "elapsed_ms": 71
+      },
+      {
+        "index": 6,
+        "status": 200,
+        "elapsed_ms": 85
+      },
+      {
+        "index": 7,
+        "status": 200,
+        "elapsed_ms": 100
+      },
+      {
+        "index": 8,
+        "status": 200,
+        "elapsed_ms": 114
+      }
+    ],
+    "error": null,
+    "completed": true,
+    "elapsed_ms": 114
+  }
+}

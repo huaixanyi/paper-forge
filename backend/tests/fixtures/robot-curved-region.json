@@ -1,0 +1,1397 @@
+{
+  "source_sha256": "6e2e9070e63cac9d99fea31fb582834d07403c0fb35686bae616199dea2fde6e",
+  "faces": [
+    {
+      "id": 1249,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.5891877822578804
+        ],
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.5891877822578804
+        ]
+      ],
+      "vertexIndices": [
+        1956,
+        1966,
+        1967,
+        1957
+      ],
+      "objSourceFaceId": 1244,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.99863,
+          0.592935
+        ],
+        [
+          -0.99863,
+          0.688348
+        ],
+        [
+          -0.990469,
+          0.688348
+        ],
+        [
+          -0.990469,
+          0.592935
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1250,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.5891877822578804
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.5891877822578804
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.5891877822578804
+        ],
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.5891877822578804
+        ]
+      ],
+      "vertexIndices": [
+        1957,
+        1967,
+        1968,
+        1958
+      ],
+      "objSourceFaceId": 1245,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.990469,
+          0.592935
+        ],
+        [
+          -0.990469,
+          0.688348
+        ],
+        [
+          -0.980382,
+          0.688348
+        ],
+        [
+          -0.980382,
+          0.592935
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1251,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.5891877822578804
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.5891877822578804
+        ],
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.5951423104848099
+        ],
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.5951423104848099
+        ]
+      ],
+      "vertexIndices": [
+        1958,
+        1968,
+        1969,
+        1959
+      ],
+      "objSourceFaceId": 1246,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.980382,
+          0.592935
+        ],
+        [
+          -0.980382,
+          0.688348
+        ],
+        [
+          -0.972221,
+          0.688348
+        ],
+        [
+          -0.972221,
+          0.592935
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1252,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.42003306041745625,
+          -0.2565620818930286,
+          0.6047773216495504
+        ]
+      ],
+      "vertexIndices": [
+        1959,
+        1969,
+        1970,
+        1960
+      ],
+      "objSourceFaceId": 1247,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.387212,
+          0.58559
+        ],
+        [
+          -0.387212,
+          0.683427
+        ],
+        [
+          -0.377375,
+          0.683427
+        ],
+        [
+          -0.377375,
+          0.58559
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1253,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.6144118761786906
+        ],
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.6144118761786906
+        ]
+      ],
+      "vertexIndices": [
+        1960,
+        1970,
+        1971,
+        1961
+      ],
+      "objSourceFaceId": 1248,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.377375,
+          0.58559
+        ],
+        [
+          -0.377375,
+          0.683427
+        ],
+        [
+          -0.367538,
+          0.683427
+        ],
+        [
+          -0.367538,
+          0.58559
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1254,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.6144118761786906
+        ],
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.6144118761786906
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.62036594777002
+        ],
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.6203664044056203
+        ]
+      ],
+      "vertexIndices": [
+        1961,
+        1971,
+        1972,
+        1962
+      ],
+      "objSourceFaceId": 1249,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.367538,
+          0.58559
+        ],
+        [
+          -0.367538,
+          0.683427
+        ],
+        [
+          -0.361458,
+          0.683427
+        ],
+        [
+          -0.361458,
+          0.58559
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1255,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.6203664044056203
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.62036594777002
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.6203664044056203
+        ],
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.62036594777002
+        ]
+      ],
+      "vertexIndices": [
+        1962,
+        1972,
+        1973,
+        1963
+      ],
+      "objSourceFaceId": 1250,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.355957,
+          0.587413
+        ],
+        [
+          -0.355957,
+          0.681132
+        ],
+        [
+          -0.346049,
+          0.681132
+        ],
+        [
+          -0.346049,
+          0.587413
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1256,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.62036594777002
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.6203664044056203
+        ],
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.6144118761786906
+        ],
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.6144114195430905
+        ]
+      ],
+      "vertexIndices": [
+        1963,
+        1973,
+        1974,
+        1964
+      ],
+      "objSourceFaceId": 1251,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.346049,
+          0.587413
+        ],
+        [
+          -0.346049,
+          0.681132
+        ],
+        [
+          -0.338033,
+          0.681132
+        ],
+        [
+          -0.338033,
+          0.587413
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1257,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.6144114195430905
+        ],
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.6144118761786906
+        ],
+        [
+          0.5158539314042001,
+          -0.22377975551729984,
+          0.6047773216495504
+        ],
+        [
+          0.42003306041745625,
+          -0.22377975551729984,
+          0.6047773216495504
+        ]
+      ],
+      "vertexIndices": [
+        1964,
+        1974,
+        1975,
+        1965
+      ],
+      "objSourceFaceId": 1252,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.967375,
+          0.599721
+        ],
+        [
+          -0.967375,
+          0.691119
+        ],
+        [
+          -0.958185,
+          0.691119
+        ],
+        [
+          -0.958185,
+          0.599721
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1258,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.22377975551729984,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.22377975551729984,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.5951423104848099
+        ],
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.5951423104848099
+        ]
+      ],
+      "vertexIndices": [
+        1965,
+        1975,
+        1966,
+        1956
+      ],
+      "objSourceFaceId": 1253,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.958185,
+          0.599721
+        ],
+        [
+          -0.958185,
+          0.691119
+        ],
+        [
+          -0.948995,
+          0.691119
+        ],
+        [
+          -0.948995,
+          0.599721
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1259,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.21704392377838583,
+          0.5815633376409292
+        ],
+        [
+          0.5158539314042001,
+          -0.22523961953121793,
+          0.5756088094139996
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.5891877822578804
+        ]
+      ],
+      "vertexIndices": [
+        1966,
+        1976,
+        1977,
+        1967
+      ],
+      "objSourceFaceId": 1254,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.637441,
+          0.983812
+        ],
+        [
+          -0.628264,
+          0.971181
+        ],
+        [
+          -0.635887,
+          0.965643
+        ],
+        [
+          -0.645064,
+          0.978273
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1260,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.5891877822578804
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.5724032275004224
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.5724032275004224
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.5891877822578804
+        ]
+      ],
+      "vertexIndices": [
+        1967,
+        1978,
+        1979,
+        1968
+      ],
+      "objSourceFaceId": 1255,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.024219,
+          0.981582
+        ],
+        [
+          -0.024219,
+          0.96597
+        ],
+        [
+          -0.033642,
+          0.96597
+        ],
+        [
+          -0.033642,
+          0.981582
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1262,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.5951423104848099
+        ],
+        [
+          0.5158539314042001,
+          -0.2693949121661425,
+          0.5899558433374582
+        ],
+        [
+          0.5158539314042001,
+          -0.27252560584128277,
+          0.5995903978665984
+        ],
+        [
+          0.5158539314042001,
+          -0.2565620818930286,
+          0.6047773216495504
+        ]
+      ],
+      "vertexIndices": [
+        1969,
+        1982,
+        1983,
+        1970
+      ],
+      "objSourceFaceId": 1257,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.903718,
+          0.9859
+        ],
+        [
+          -0.898894,
+          0.971051
+        ],
+        [
+          -0.907855,
+          0.96814
+        ],
+        [
+          -0.91268,
+          0.982988
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1263,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.27252560584128277,
+          0.6099637887969022
+        ],
+        [
+          0.5158539314042001,
+          -0.2693949121661425,
+          0.6195983433260424
+        ],
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.6144118761786906
+        ]
+      ],
+      "vertexIndices": [
+        1970,
+        1984,
+        1985,
+        1971
+      ],
+      "objSourceFaceId": 1258,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.058924,
+          0.981948
+        ],
+        [
+          -0.063748,
+          0.967099
+        ],
+        [
+          -0.07271,
+          0.970011
+        ],
+        [
+          -0.067886,
+          0.98486
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1264,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.25343184485348863,
+          0.6144118761786906
+        ],
+        [
+          0.5158543880398003,
+          -0.26329745699634255,
+          0.6279908490225714
+        ],
+        [
+          0.5158543880398003,
+          -0.2551017612435102,
+          0.6339453772495011
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.62036594777002
+        ]
+      ],
+      "vertexIndices": [
+        1971,
+        1986,
+        1987,
+        1972
+      ],
+      "objSourceFaceId": 1259,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.862482,
+          0.96376
+        ],
+        [
+          -0.871658,
+          0.97639
+        ],
+        [
+          -0.864035,
+          0.981928
+        ],
+        [
+          -0.854859,
+          0.969298
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1265,
+      "vertices": [
+        [
+          0.5158543880398003,
+          -0.2452361491006563,
+          0.6371509591630784
+        ],
+        [
+          0.5158543880398003,
+          -0.23510568830967216,
+          0.6371509591630784
+        ],
+        [
+          0.5158539314042001,
+          -0.23510568830967216,
+          0.6203664044056203
+        ],
+        [
+          0.5158539314042001,
+          -0.2452361491006563,
+          0.62036594777002
+        ]
+      ],
+      "vertexIndices": [
+        1988,
+        1989,
+        1973,
+        1972
+      ],
+      "objSourceFaceId": 1260,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.250472,
+          0.96992
+        ],
+        [
+          -0.241049,
+          0.96992
+        ],
+        [
+          -0.241049,
+          0.954306
+        ],
+        [
+          -0.250472,
+          0.954306
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1267,
+      "vertices": [
+        [
+          0.5158539314042001,
+          -0.2109464686085859,
+          0.6195983433260424
+        ],
+        [
+          0.5158539314042001,
+          -0.2078162315690457,
+          0.6099637887969022
+        ],
+        [
+          0.5158539314042001,
+          -0.22377975551729984,
+          0.6047773216495504
+        ],
+        [
+          0.5158539314042001,
+          -0.22690999255683983,
+          0.6144118761786906
+        ]
+      ],
+      "vertexIndices": [
+        1992,
+        1993,
+        1975,
+        1974
+      ],
+      "objSourceFaceId": 1262,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.951748,
+          0.981317
+        ],
+        [
+          -0.942786,
+          0.984229
+        ],
+        [
+          -0.937962,
+          0.96938
+        ],
+        [
+          -0.946924,
+          0.966469
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1270,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.5891877822578804
+        ],
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.5891877822578804
+        ],
+        [
+          0.420050869205865,
+          -0.2452361491006563,
+          0.5724032275004224
+        ],
+        [
+          0.420050869205865,
+          -0.23510568830967216,
+          0.5724032275004224
+        ]
+      ],
+      "vertexIndices": [
+        1957,
+        1958,
+        1998,
+        1999
+      ],
+      "objSourceFaceId": 1265,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.157052,
+          0.959672
+        ],
+        [
+          -0.166475,
+          0.959672
+        ],
+        [
+          -0.166475,
+          0.975285
+        ],
+        [
+          -0.157052,
+          0.975285
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1272,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.5951423104848099
+        ],
+        [
+          0.42003306041745625,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.42005132584146526,
+          -0.27252560584128277,
+          0.5995903978665984
+        ],
+        [
+          0.42005132584146526,
+          -0.2693949121661425,
+          0.5899558433374582
+        ]
+      ],
+      "vertexIndices": [
+        1959,
+        1960,
+        2002,
+        2003
+      ],
+      "objSourceFaceId": 1267,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.390201,
+          0.985753
+        ],
+        [
+          -0.38124,
+          0.982842
+        ],
+        [
+          -0.386064,
+          0.967993
+        ],
+        [
+          -0.395026,
+          0.970905
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1273,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.2565620818930286,
+          0.6047773216495504
+        ],
+        [
+          0.42003306041745625,
+          -0.25343184485348863,
+          0.6144118761786906
+        ],
+        [
+          0.42005132584146526,
+          -0.2693949121661425,
+          0.6195983433260424
+        ],
+        [
+          0.42005132584146526,
+          -0.27252560584128277,
+          0.6099637887969022
+        ]
+      ],
+      "vertexIndices": [
+        1960,
+        1961,
+        2004,
+        2005
+      ],
+      "objSourceFaceId": 1268,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.133267,
+          0.98409
+        ],
+        [
+          -0.124305,
+          0.987002
+        ],
+        [
+          -0.119481,
+          0.972154
+        ],
+        [
+          -0.128442,
+          0.969242
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1275,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.2452361491006563,
+          0.6203664044056203
+        ],
+        [
+          0.42003306041745625,
+          -0.23510568830967216,
+          0.62036594777002
+        ],
+        [
+          0.420050869205865,
+          -0.23510568830967216,
+          0.6371509591630784
+        ],
+        [
+          0.420050869205865,
+          -0.2452361491006563,
+          0.6371509591630784
+        ]
+      ],
+      "vertexIndices": [
+        1962,
+        1963,
+        2008,
+        2009
+      ],
+      "objSourceFaceId": 1270,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.287587,
+          0.977965
+        ],
+        [
+          -0.278165,
+          0.977965
+        ],
+        [
+          -0.278165,
+          0.962353
+        ],
+        [
+          -0.287587,
+          0.962353
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1277,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.6144114195430905
+        ],
+        [
+          0.42003306041745625,
+          -0.22377975551729984,
+          0.6047773216495504
+        ],
+        [
+          0.420050869205865,
+          -0.2078162315690457,
+          0.6099637887969022
+        ],
+        [
+          0.420050869205865,
+          -0.2109464686085859,
+          0.6195983433260424
+        ]
+      ],
+      "vertexIndices": [
+        1964,
+        1965,
+        2012,
+        2013
+      ],
+      "objSourceFaceId": 1272,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.546245,
+          0.970186
+        ],
+        [
+          -0.555207,
+          0.973098
+        ],
+        [
+          -0.550383,
+          0.987946
+        ],
+        [
+          -0.541421,
+          0.985035
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    },
+    {
+      "id": 1278,
+      "vertices": [
+        [
+          0.42003306041745625,
+          -0.22690999255683983,
+          0.5951423104848099
+        ],
+        [
+          0.420050869205865,
+          -0.2109464686085859,
+          0.5899558433374582
+        ],
+        [
+          0.420050869205865,
+          -0.2078162315690457,
+          0.5995903978665984
+        ],
+        [
+          0.42003306041745625,
+          -0.22377975551729984,
+          0.6047773216495504
+        ]
+      ],
+      "vertexIndices": [
+        1956,
+        2014,
+        2015,
+        1965
+      ],
+      "objSourceFaceId": 1273,
+      "partId": "part_020",
+      "texUV": [
+        [
+          -0.718375,
+          0.970698
+        ],
+        [
+          -0.7232,
+          0.985546
+        ],
+        [
+          -0.714238,
+          0.988458
+        ],
+        [
+          -0.709414,
+          0.973609
+        ]
+      ],
+      "materialName": "white_area",
+      "objMetadata": {
+        "object_name": "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP",
+        "object_id": 61,
+        "groups": [
+          "Robot_Rigged_Model_axis_GEO1_Robot_Rigged_Model_left_finger_axis_GRP"
+        ],
+        "smoothing_group": null
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "part_020",
+      "name": "独立组件 #20 (Part 020)",
+      "codeName": "Part 020",
+      "color": "#EC4899",
+      "faceCount": 30,
+      "visible": true,
+      "isMainBody": false,
+      "boundaryEdges": []
+    }
+  ]
+}

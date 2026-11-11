@@ -1,0 +1,100 @@
+{
+  "name": "PAPERFORGE · 纸模智能生产后台 | Dark Command Center",
+  "lastModified": "2026-10-28T09:45:01Z",
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "PAPERFORGE · 客户创作工作台",
+      "children": [
+        {
+          "id": "5:2",
+          "name": "00 · 客户门户首页 / PAPERFORGE",
+          "type": "FRAME",
+          "bounds": {
+            "x": 0,
+            "y": 1140,
+            "width": 1600,
+            "height": 1440
+          }
+        },
+        {
+          "id": "6:2",
+          "name": "WORKSPACE · 01 模型导入与预处理",
+          "type": "FRAME",
+          "bounds": {
+            "x": 0,
+            "y": 2750,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:115",
+          "name": "WORKSPACE · 02 双向联动与切缝编辑",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1680,
+            "y": 2750,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:271",
+          "name": "WORKSPACE · 03 质量检测与修复",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3360,
+            "y": 2750,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:403",
+          "name": "WORKSPACE · 04 纸张排版 / 尺寸与预检",
+          "type": "FRAME",
+          "bounds": {
+            "x": 0,
+            "y": 3790,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:536",
+          "name": "WORKSPACE · 05 材质与纹理编辑",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1680,
+            "y": 3790,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:660",
+          "name": "WORKSPACE · 06 拼装说明与版本管理",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3360,
+            "y": 3790,
+            "width": 1600,
+            "height": 960
+          }
+        },
+        {
+          "id": "6:798",
+          "name": "WORKSPACE · 07 我的项目库与版本管理",
+          "type": "FRAME",
+          "bounds": {
+            "x": 0,
+            "y": 4850,
+            "width": 1600,
+            "height": 960
+          }
+        }
+      ]
+    }
+  ]
+}

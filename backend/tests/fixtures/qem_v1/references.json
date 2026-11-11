@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "model_sha256": "c430e66eabc840ed13e4297bc6118fc3c37dae4281bd3c3cdd215f37a2434a4e",
+  "vertex_index_base": 0,
+  "coordinate_system": "original OBJ vertex coordinates; viewer centers and scales maximum span to 250 mm",
+  "annotation_status": "reviewed",
+  "annotation_note": "User confirmed the eight paths currently stored in this file via conversation. No edited review export was supplied; original vertex sequences are unchanged.",
+  "approval": {
+    "method": "conversation",
+    "reviewed_by": "user",
+    "statement": "已确认、",
+    "date": "2026-11-08",
+    "edited_export_received": false,
+    "confirmed_path_count": 8,
+    "paths_sha256": "1a15682bb243d80c22e2f14251a6758e5b0f7a1cc367ebb76dfedba84a6017a8",
+    "hash_format": "SHA-256 of UTF-8 JSON [{id,vertex_ids}], path order preserved, sort_keys=true, separators=(comma,colon), ensure_ascii=true"
+  },
+  "views": {
+    "top": { "direction": [0, 1, 0], "up": [0, 0, 1], "span_mm": 285 },
+    "side": { "direction": [1, 0, 0], "up": [0, 1, 0], "span_mm": 285 },
+    "rear_oblique": { "direction": [1, 0.45, -1], "up": [0, 1, 0], "span_mm": 285 }
+  },
+  "identity_check": {
+    "original_file_name": "qem-v1.obj",
+    "saved_project_id": "ea979fbdab6d2f08",
+    "saved_import_snapshot_topology_matches": true,
+    "max_normalized_vertex_error": 2.220446049250313e-16,
+    "active_upload_used": false
+  },
+  "paths": [
+    {
+      "id": "body-spine",
+      "name": "躯干背部中线",
+      "region": "torso",
+      "family": "longitudinal",
+      "preferred_view": "top",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [731, 267, 271, 524, 523]
+    },
+    {
+      "id": "body-positive-longitudinal",
+      "name": "躯干背部平行线（+X）",
+      "region": "torso",
+      "family": "longitudinal",
+      "preferred_view": "top",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [249, 260, 262, 729, 728, 525, 522]
+    },
+    {
+      "id": "body-negative-longitudinal",
+      "name": "躯干背部平行线（−X）",
+      "region": "torso",
+      "family": "longitudinal",
+      "preferred_view": "top",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [455, 457, 265, 263, 268, 270, 869]
+    },
+    {
+      "id": "body-outer-longitudinal",
+      "name": "躯干外侧纵线（+X）",
+      "region": "torso",
+      "family": "longitudinal",
+      "preferred_view": "rear_oblique",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [248, 259, 730, 984, 983, 273]
+    },
+    {
+      "id": "body-transverse-ring",
+      "name": "躯干前段横向闭环",
+      "region": "torso",
+      "family": "circumferential",
+      "preferred_view": "rear_oblique",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "closed": true,
+      "vertex_ids": [248, 262, 267, 265, 264, 779, 466, 467, 468, 877, 854, 851, 852, 953, 247, 248]
+    },
+    {
+      "id": "front-leg-longitudinal",
+      "name": "前腿外侧顺向线（+X）",
+      "region": "front_leg",
+      "family": "longitudinal",
+      "preferred_view": "side",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [734, 732, 648, 647, 653, 618]
+    },
+    {
+      "id": "rear-leg-longitudinal",
+      "name": "后腿外侧顺向线（+X）",
+      "region": "rear_leg",
+      "family": "longitudinal",
+      "preferred_view": "side",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [273, 272, 6, 5, 164, 131, 160, 157, 158, 202, 201, 200]
+    },
+    {
+      "id": "tail-longitudinal",
+      "name": "尾部顺向中线",
+      "region": "tail",
+      "family": "longitudinal",
+      "preferred_view": "rear_oblique",
+      "origin": "assistant_visual_draft",
+      "review_status": "confirmed",
+      "reviewed_by": "user",
+      "review_method": "conversation",
+      "vertex_ids": [523, 544, 543, 545, 661, 143, 141, 150, 151]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "native_original_model_and_both_unfolded_polygons_render_with_all_uv_patterns_in_material_mode": true,
+    "native_quad_pentagon_all_uv_corners_materials_and_source_rings_survive_ui_unfold_texture_disk_reload": true
+  },
+  "stages": {
+    "native_quad_pentagon_unfold": {
+      "working_faces": 2,
+      "candidate_count": 2,
+      "island_count": 2,
+      "max_curved_edge_error_mm": 0,
+      "cut_reason_counts": {
+        "manual_seam": 0,
+        "cycle_opening": 0,
+        "overlap": 0,
+        "bottleneck_split": 0
+      }
+    },
+    "native_texture_render": {
+      "visible_uv_triangle_patterns": 5,
+      "original_model_mode": true,
+      "material_mode": true,
+      "all_parts_selected": true
+    }
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "isolation_preflight": {
+    "cwd": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app",
+    "storage": "C:\\Users\\nekoyo\\AppData\\Local\\Temp\\paperforge-p4-browser-c9gn6afj\\app\\storage\\projects",
+    "backend": "http://127.0.0.1:8004"
+  },
+  "native_uv_isolated_project_id": "b42186ded2500a53",
+  "completed": true
+}
